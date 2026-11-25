@@ -1,0 +1,6535 @@
+{
+ "abstimmen": {
+  "alphas": [
+   0.25,
+   0.5,
+   0.75,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "gewaehlt_eps": 0.5,
+  "gewaehlt_zusammenhang": 1.5,
+  "werte": {
+   "0.25": {
+    "eps_median_mittel": 0.9175281103922271,
+    "je_netz": [
+     {
+      "behalten": 0.31084828711256113,
+      "eps_max": 1.8843791987120913,
+      "eps_median": 1.0,
+      "quer_median": 0.6696187514084557,
+      "zerfallen": 27,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.3104765784114053,
+      "eps_max": 1.9502279197051413,
+      "eps_median": 0.8698337696770596,
+      "quer_median": 0.5084484117861441,
+      "zerfallen": 5,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.4779203899268887,
+      "eps_max": 2.1649623558620696,
+      "eps_median": 0.8827505614996214,
+      "quer_median": 0.5355143852732942,
+      "zerfallen": 18,
+      "ziehungen": 100
+     }
+    ],
+    "zerfall_anteil": 0.16666666666666666
+   },
+   "0.5": {
+    "eps_median_mittel": 0.8982292139739249,
+    "je_netz": [
+     {
+      "behalten": 0.30163947797716145,
+      "eps_max": 2.1572034372602547,
+      "eps_median": 0.9304643201496661,
+      "quer_median": 0.5394820758911185,
+      "zerfallen": 13,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.30078615071283094,
+      "eps_max": 2.7668467601157998,
+      "eps_median": 0.8733501931947933,
+      "quer_median": 0.3112943141028975,
+      "zerfallen": 3,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.461779041429732,
+      "eps_max": 1.277531782172935,
+      "eps_median": 0.8908731285773153,
+      "quer_median": 0.47598528634351445,
+      "zerfallen": 8,
+      "ziehungen": 100
+     }
+    ],
+    "zerfall_anteil": 0.08
+   },
+   "0.75": {
+    "eps_median_mittel": 1.0223456606864705,
+    "je_netz": [
+     {
+      "behalten": 0.28278955954323,
+      "eps_max": 1.6795256491999124,
+      "eps_median": 1.018608686218828,
+      "quer_median": 0.4080446924868044,
+      "zerfallen": 4,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.2827006109979634,
+      "eps_max": 1.7520610944432917,
+      "eps_median": 1.0263148419528603,
+      "quer_median": 0.33555843420531006,
+      "zerfallen": 0,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.4331234768480909,
+      "eps_max": 1.5418572857471515,
+      "eps_median": 1.022113453887723,
+      "quer_median": 0.34565465007117724,
+      "zerfallen": 2,
+      "ziehungen": 100
+     }
+    ],
+    "zerfall_anteil": 0.02
+   },
+   "1.0": {
+    "eps_median_mittel": 1.2083953394329727,
+    "je_netz": [
+     {
+      "behalten": 0.25689641109298533,
+      "eps_max": 1.8750973846097398,
+      "eps_median": 1.2701277197778238,
+      "quer_median": 0.38855060739272096,
+      "zerfallen": 1,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.2560529531568228,
+      "eps_max": 1.976813372444064,
+      "eps_median": 1.1959012189143658,
+      "quer_median": 0.3071461593361867,
+      "zerfallen": 0,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.3945653939886271,
+      "eps_max": 1.6695379744946957,
+      "eps_median": 1.1591570796067288,
+      "quer_median": 0.3457161326873005,
+      "zerfallen": 0,
+      "ziehungen": 100
+     }
+    ],
+    "zerfall_anteil": 0.0033333333333333335
+   },
+   "1.5": {
+    "eps_median_mittel": 2.1108735190555454,
+    "je_netz": [
+     {
+      "behalten": 0.19443311582381728,
+      "eps_max": 3.545085121769887,
+      "eps_median": 2.252170562563031,
+      "quer_median": 0.3084855524865816,
+      "zerfallen": 0,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.19421588594704686,
+      "eps_max": 3.0847241813884363,
+      "eps_median": 2.18337392467399,
+      "quer_median": 0.3676098870372204,
+      "zerfallen": 0,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.3078919577579204,
+      "eps_max": 3.041774868818621,
+      "eps_median": 1.8970760699296165,
+      "quer_median": 0.30626582819860904,
+      "zerfallen": 0,
+      "ziehungen": 100
+     }
+    ],
+    "zerfall_anteil": 0.0
+   },
+   "2.0": {
+    "eps_median_mittel": 4.50368622399758,
+    "je_netz": [
+     {
+      "behalten": 0.14301386623164764,
+      "eps_max": 8.306042460044264,
+      "eps_median": 4.870395399294079,
+      "quer_median": 0.3111477848878855,
+      "zerfallen": 0,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.1424765784114053,
+      "eps_max": 8.838911181794476,
+      "eps_median": 4.966640134406638,
+      "quer_median": 0.4136871556447954,
+      "zerfallen": 0,
+      "ziehungen": 100
+     },
+     {
+      "behalten": 0.2321770917952884,
+      "eps_max": 5.775254095154628,
+      "eps_median": 3.6740231382920214,
+      "quer_median": 0.3036772579371086,
+      "zerfallen": 0,
+      "ziehungen": 100
+     }
+    ],
+    "zerfall_anteil": 0.0
+   }
+  }
+ },
+ "gewichte": {
+  "knoten": {
+   "1": {
+    "behalten": 0.2524972222222222,
+    "eps_median": {
+     "beste": 0.8140406701232573,
+     "kantenzahl": 1.3551166985999468,
+     "pi": 1.009853840898768,
+     "zug": 1.202716535969481
+    },
+    "q": 1060,
+    "zerfallen": 1,
+    "ziehungen": 100
+   },
+   "2": {
+    "behalten": 0.4369361111111112,
+    "eps_median": {
+     "beste": 0.6053819424090402,
+     "kantenzahl": 0.8229311974296651,
+     "pi": 0.6060468965042214,
+     "zug": 0.835896947758459
+    },
+    "q": 2119,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "4": {
+    "behalten": 0.6741666666666668,
+    "eps_median": {
+     "beste": 0.3995313064579028,
+     "kantenzahl": 0.43213615263066907,
+     "pi": 0.3772767951585801,
+     "zug": 0.5515205663620595
+    },
+    "q": 4239,
+    "zerfallen": 0,
+    "ziehungen": 100
+   }
+  },
+  "punktnetz": {
+   "1": {
+    "behalten": 0.23105250000000002,
+    "eps_median": {
+     "beste": 0.839983723834822,
+     "kantenzahl": 1.743538104082331,
+     "pi": 0.9872278177840752,
+     "zug": 1.1683898186160047
+    },
+    "q": 1060,
+    "zerfallen": 1,
+    "ziehungen": 100
+   },
+   "2": {
+    "behalten": 0.4059775,
+    "eps_median": {
+     "beste": 0.6581509481618453,
+     "kantenzahl": 1.0463310073848444,
+     "pi": 0.6156032252913021,
+     "zug": 0.7821355465678038
+    },
+    "q": 2119,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "4": {
+    "behalten": 0.6414850000000001,
+    "eps_median": {
+     "beste": 0.44479860973718127,
+     "kantenzahl": 0.5480122869084939,
+     "pi": 0.384991540907841,
+     "zug": 0.5408977200621468
+    },
+    "q": 4239,
+    "zerfallen": 0,
+    "ziehungen": 100
+   }
+  },
+  "voll1": {
+   "1": {
+    "behalten": 0.14868116351313188,
+    "eps_median": {
+     "beste": 0.9324502710730578,
+     "kantenzahl": 5.71916508538607,
+     "pi": 1.040845434766302,
+     "zug": 1.1732754927272118
+    },
+    "q": 574,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "2": {
+    "behalten": 0.27545043772945504,
+    "eps_median": {
+     "beste": 0.788174759100879,
+     "kantenzahl": 2.6355236139612606,
+     "pi": 0.6749683305362537,
+     "zug": 0.7724625276259797
+    },
+    "q": 1149,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "4": {
+    "behalten": 0.47534029935046607,
+    "eps_median": {
+     "beste": 0.5601399446047287,
+     "kantenzahl": 1.105858051198437,
+     "pi": 0.42407176278249403,
+     "zug": 0.5415198888398992
+    },
+    "q": 2298,
+    "zerfallen": 0,
+    "ziehungen": 100
+   }
+  },
+  "voll3": {
+   "1": {
+    "behalten": 0.14901213660739482,
+    "eps_median": {
+     "beste": 0.9165286642493642,
+     "kantenzahl": 3.6894591013462437,
+     "pi": 1.0814199885996016,
+     "zug": 1.1887309888616984
+    },
+    "q": 574,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "2": {
+    "behalten": 0.27590177815410666,
+    "eps_median": {
+     "beste": 0.784640806962811,
+     "kantenzahl": 2.61715255049891,
+     "pi": 0.6685626491946739,
+     "zug": 0.7731331399785165
+    },
+    "q": 1149,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "4": {
+    "behalten": 0.4751340671747107,
+    "eps_median": {
+     "beste": 0.5534099699203127,
+     "kantenzahl": 1.1051693404632803,
+     "pi": 0.43584541094740836,
+     "zug": 0.5417005085903234
+    },
+    "q": 2298,
+    "zerfallen": 0,
+    "ziehungen": 100
+   }
+  },
+  "vollstaendig": {
+   "1": {
+    "behalten": 0.06500313199105145,
+    "eps_median": {
+     "beste": 0.794605823430534,
+     "kantenzahl": 1.0979934816667505,
+     "pi": 1.0933469521178136,
+     "zug": 1.163210867064381
+    },
+    "q": 752,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "2": {
+    "behalten": 0.12583534675615213,
+    "eps_median": {
+     "beste": 0.6143088457337011,
+     "kantenzahl": 0.7390546885109438,
+     "pi": 0.7374110064176845,
+     "zug": 0.7782851920324297
+    },
+    "q": 1503,
+    "zerfallen": 0,
+    "ziehungen": 100
+   },
+   "4": {
+    "behalten": 0.23595257270693512,
+    "eps_median": {
+     "beste": 0.4434051849656855,
+     "kantenzahl": 0.48888296749307325,
+     "pi": 0.4904390072012075,
+     "zug": 0.5231872915506075
+    },
+    "q": 3006,
+    "zerfallen": 0,
+    "ziehungen": 100
+   }
+  }
+ },
+ "mess_seed": 71025,
+ "streichen": {
+  "m": [
+   210,
+   210,
+   210,
+   210,
+   210,
+   210,
+   210,
+   210,
+   210,
+   210
+  ],
+  "n": [
+   150,
+   150,
+   150,
+   150,
+   150,
+   150,
+   150,
+   150,
+   150,
+   150
+  ],
+  "netze": 10,
+  "tabelle": {
+   "10": {
+    "gross_einmal": {
+     "anteil": 0.8346666666666668,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9959999999999999,
+     "netze_zusammen": 4,
+     "zusammen": 0.4
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9337466666666666,
+     "netze_zusammen": 0,
+     "zusammen": 0.012
+    }
+   },
+   "11": {
+    "gross_einmal": {
+     "anteil": 0.8206666666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9946666666666667,
+     "netze_zusammen": 3,
+     "zusammen": 0.3
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9252666666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.002
+    }
+   },
+   "12": {
+    "gross_einmal": {
+     "anteil": 0.806,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9933333333333334,
+     "netze_zusammen": 3,
+     "zusammen": 0.3
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9153199999999998,
+     "netze_zusammen": 0,
+     "zusammen": 0.002
+    }
+   },
+   "13": {
+    "gross_einmal": {
+     "anteil": 0.786,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9926666666666668,
+     "netze_zusammen": 2,
+     "zusammen": 0.2
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9032399999999999,
+     "netze_zusammen": 0,
+     "zusammen": 0.002
+    }
+   },
+   "14": {
+    "gross_einmal": {
+     "anteil": 0.7686666666666666,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.992,
+     "netze_zusammen": 2,
+     "zusammen": 0.2
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.8937066666666666,
+     "netze_zusammen": 0,
+     "zusammen": 0.002
+    }
+   },
+   "15": {
+    "gross_einmal": {
+     "anteil": 0.752,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9893333333333334,
+     "netze_zusammen": 2,
+     "zusammen": 0.2
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.8752933333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "16": {
+    "gross_einmal": {
+     "anteil": 0.7453333333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9833333333333332,
+     "netze_zusammen": 2,
+     "zusammen": 0.2
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.8630666666666666,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "17": {
+    "gross_einmal": {
+     "anteil": 0.7186666666666668,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9813333333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.8496533333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "18": {
+    "gross_einmal": {
+     "anteil": 0.6859999999999999,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9720000000000001,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.8362933333333332,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "19": {
+    "gross_einmal": {
+     "anteil": 0.6766666666666666,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.968,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.8218933333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "20": {
+    "gross_einmal": {
+     "anteil": 0.6666666666666666,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9646666666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.80504,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "21": {
+    "gross_einmal": {
+     "anteil": 0.6559999999999999,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9613333333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.7888133333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "22": {
+    "gross_einmal": {
+     "anteil": 0.6386666666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9573333333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.7663333333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "23": {
+    "gross_einmal": {
+     "anteil": 0.6013333333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9506666666666665,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.7424533333333334,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "24": {
+    "gross_einmal": {
+     "anteil": 0.5840000000000001,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.944,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.7214799999999999,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "25": {
+    "gross_einmal": {
+     "anteil": 0.5633333333333332,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9086666666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.7027599999999999,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    }
+   },
+   "5": {
+    "gross_einmal": {
+     "anteil": 0.9093333333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9734533333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.11600000000000002
+    }
+   },
+   "6": {
+    "gross_einmal": {
+     "anteil": 0.8879999999999999,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9615600000000001,
+     "netze_zusammen": 0,
+     "zusammen": 0.05800000000000001
+    }
+   },
+   "7": {
+    "gross_einmal": {
+     "anteil": 0.8780000000000001,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9993333333333332,
+     "netze_zusammen": 9,
+     "zusammen": 0.9
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9552266666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.03200000000000001
+    }
+   },
+   "8": {
+    "gross_einmal": {
+     "anteil": 0.8613333333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9973333333333333,
+     "netze_zusammen": 6,
+     "zusammen": 0.6
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9476666666666667,
+     "netze_zusammen": 0,
+     "zusammen": 0.018
+    }
+   },
+   "9": {
+    "gross_einmal": {
+     "anteil": 0.8473333333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.0
+    },
+    "klein_einmal": {
+     "anteil": 0.9973333333333333,
+     "netze_zusammen": 6,
+     "zusammen": 0.6
+    },
+    "klein_neu": {
+     "anteil": 1.0,
+     "netze_zusammen": 10,
+     "zusammen": 1.0
+    },
+    "zufaellig": {
+     "anteil": 0.9414533333333333,
+     "netze_zusammen": 0,
+     "zusammen": 0.016
+    }
+   }
+  },
+  "zufallsfolgen": 50
+ },
+ "wuerfel": {
+  "dicht10": {
+   "info": {
+    "bruecken": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dreiecke_max": 22505,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.002369541158970559,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.262712027457453,
+      "gleich": 0.262712027457453,
+      "gradterm": 0.269194848285275,
+      "mischung": 1.8225507047967638e-05,
+      "nachbarn": 1.0601167103009714e-09,
+      "r": 0.02180267079684224,
+      "wald05": 0.1708678410328257,
+      "wald15": 0.08585908361336284
+     },
+     "1": {
+      "bruecken": 0.06901760937080553,
+      "gleich": 0.06901760937080553,
+      "gradterm": 0.07246586634333221,
+      "mischung": 3.32169107155518e-10,
+      "nachbarn": 1.1238474394593537e-18,
+      "r": 0.0004753564538754775,
+      "wald05": 0.029195819099219,
+      "wald15": 0.007371782238926431
+     },
+     "2": {
+      "bruecken": 0.004775459267915803,
+      "gleich": 0.004775459267915803,
+      "gradterm": 0.0052643205136594685,
+      "mischung": 1.1263168782517126e-19,
+      "nachbarn": 1.3132518334834674e-36,
+      "r": 2.276007436403034e-07,
+      "wald05": 0.0008552422330334906,
+      "wald15": 5.459548388981721e-05
+     },
+     "4": {
+      "bruecken": 2.274756786632515e-05,
+      "gleich": 2.274756786632515e-05,
+      "gradterm": 2.764453570961137e-05,
+      "mischung": 1.2427365471163905e-38,
+      "nachbarn": 1.658680491223523e-72,
+      "r": 5.1429519411425034e-14,
+      "wald05": 7.29004932640721e-07,
+      "wald15": 2.966891846688396e-09
+     }
+    },
+    "m": [
+     3867,
+     4084
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 40,
+    "r_gradterm": {
+     "anzahl_quer": 10.0,
+     "gt_innen": 0.05,
+     "gt_quer": 0.04935950898262782,
+     "gt_rang_quer": 0.45405358445071253,
+     "r_innen": 0.04950678321786923,
+     "r_quer": 0.14343942272838267,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9904704627510423,
+     "r_ueber_gt_quer": 2.8956329101808023,
+     "rel_innen": 0.00962122306002093,
+     "rel_innen_max": 0.01876678433631635,
+     "rel_max": 0.6864475424146007,
+     "rel_median": 0.009626028422387814,
+     "rel_quer": 0.6546516171463015
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 10,
+     "gt_innen": 0.05,
+     "gt_quer": 0.04986669521553243,
+     "gt_rang_quer": 0.4498989898989899,
+     "r_innen": 0.049543394843975214,
+     "r_quer": 0.1433122809416442,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9905430978593068,
+     "r_ueber_gt_quer": 2.8772044377275368,
+     "rel_innen": 0.009547188978527743,
+     "rel_innen_max": 0.0188201324414371,
+     "rel_max": 0.685761511449099,
+     "rel_median": 0.009559870463346276,
+     "rel_quer": 0.6524401675743197
+    },
+    "waelder": [
+     21,
+     21,
+     21,
+     21,
+     22,
+     21,
+     22,
+     21,
+     21,
+     21,
+     22,
+     21,
+     22,
+     22,
+     21,
+     21,
+     21,
+     22,
+     21,
+     21,
+     21,
+     21,
+     22,
+     21,
+     22,
+     21,
+     22,
+     21,
+     22,
+     22,
+     21,
+     21,
+     21,
+     21,
+     21,
+     21,
+     21,
+     21,
+     21,
+     22
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.12478444705684867,
+     "eps_max": 3.850764992403999,
+     "eps_median": 1.773644575462922,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.5064150943396226,
+     "zerfallen": 321,
+     "ziehungen": 400
+    },
+    "0.5|gleich": {
+     "behalten": 0.12478444705684867,
+     "eps_max": 3.850764992403999,
+     "eps_median": 1.773644575462922,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.5064150943396226,
+     "zerfallen": 321,
+     "ziehungen": 400
+    },
+    "0.5|gradterm": {
+     "behalten": 0.12475717902480396,
+     "eps_max": 3.417043612582786,
+     "eps_median": 1.769201128964164,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.5441120095837078,
+     "zerfallen": 307,
+     "ziehungen": 400
+    },
+    "0.5|mischung": {
+     "behalten": 0.12397064190759247,
+     "eps_max": 2.7666069855191058,
+     "eps_median": 1.7788252210406132,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.19806473658415724,
+     "zerfallen": 268,
+     "ziehungen": 400
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.12218693000361,
+     "eps_max": 2.936918562240734,
+     "eps_median": 1.8550813309921552,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.16118908918307087,
+     "zerfallen": 289,
+     "ziehungen": 400
+    },
+    "0.5|r": {
+     "behalten": 0.1246706926563868,
+     "eps_max": 2.449952049728651,
+     "eps_median": 1.7534770267947306,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.3140982917184023,
+     "zerfallen": 268,
+     "ziehungen": 400
+    },
+    "0.5|wald05": {
+     "behalten": 0.12304875079312921,
+     "eps_max": 4.1856172163813365,
+     "eps_median": 2.0385154161715873,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.508171693441212,
+     "zerfallen": 313,
+     "ziehungen": 400
+    },
+    "0.5|wald15": {
+     "behalten": 0.10046494510731825,
+     "eps_max": 9.707173081484282,
+     "eps_median": 5.169422670269229,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.7554987929440999,
+     "zerfallen": 355,
+     "ziehungen": 400
+    },
+    "1|bruecken": {
+     "behalten": 0.23389100138878327,
+     "eps_max": 2.2924381463219508,
+     "eps_median": 1.1796168662741324,
+     "netze_mit_zerfall": 21,
+     "quer_median": 0.49396226415094346,
+     "zerfallen": 30,
+     "ziehungen": 400
+    },
+    "1|gleich": {
+     "behalten": 0.23389100138878327,
+     "eps_max": 2.2924381463219508,
+     "eps_median": 1.1796168662741324,
+     "netze_mit_zerfall": 21,
+     "quer_median": 0.49396226415094346,
+     "zerfallen": 30,
+     "ziehungen": 400
+    },
+    "1|gradterm": {
+     "behalten": 0.23376479250228346,
+     "eps_max": 2.513785986130788,
+     "eps_median": 1.1895157710630238,
+     "netze_mit_zerfall": 26,
+     "quer_median": 0.46461775583573395,
+     "zerfallen": 33,
+     "ziehungen": 400
+    },
+    "1|mischung": {
+     "behalten": 0.23159172173288098,
+     "eps_max": 2.1982140201806954,
+     "eps_median": 1.1976845092660713,
+     "netze_mit_zerfall": 3,
+     "quer_median": 0.15681611189536915,
+     "zerfallen": 3,
+     "ziehungen": 400
+    },
+    "1|nachbarn": {
+     "behalten": 0.22706724011516663,
+     "eps_max": 1.7828022496604152,
+     "eps_median": 1.218365975460706,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.11276673778027897,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "1|r": {
+     "behalten": 0.23340367202413895,
+     "eps_max": 2.2005249053054747,
+     "eps_median": 1.164420937246972,
+     "netze_mit_zerfall": 4,
+     "quer_median": 0.29290073509177306,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "1|wald05": {
+     "behalten": 0.22786002200572475,
+     "eps_max": 2.13716209684239,
+     "eps_median": 1.319796091274164,
+     "netze_mit_zerfall": 19,
+     "quer_median": 0.3467731876453698,
+     "zerfallen": 23,
+     "ziehungen": 400
+    },
+    "1|wald15": {
+     "behalten": 0.16478304164917834,
+     "eps_max": 6.394843064333369,
+     "eps_median": 3.2081369801992263,
+     "netze_mit_zerfall": 14,
+     "quer_median": 0.5235013434613962,
+     "zerfallen": 15,
+     "ziehungen": 400
+    },
+    "2|bruecken": {
+     "behalten": 0.41292736166482497,
+     "eps_max": 1.5558282077576049,
+     "eps_median": 0.8103225859520786,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.26644643699858434,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "2|gleich": {
+     "behalten": 0.41292736166482497,
+     "eps_max": 1.5558282077576049,
+     "eps_median": 0.8103225859520786,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.26644643699858434,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "2|gradterm": {
+     "behalten": 0.41234686637885404,
+     "eps_max": 1.632653909343023,
+     "eps_median": 0.7970032156277737,
+     "netze_mit_zerfall": 4,
+     "quer_median": 0.28273381377640694,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "2|mischung": {
+     "behalten": 0.40784041371702656,
+     "eps_max": 1.182170068618583,
+     "eps_median": 0.7942445986399054,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.09877148714579356,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|nachbarn": {
+     "behalten": 0.3989510755975543,
+     "eps_max": 1.2010076220260402,
+     "eps_median": 0.8056816912633865,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0711470433949149,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|r": {
+     "behalten": 0.41177330599861883,
+     "eps_max": 1.2145854160248488,
+     "eps_median": 0.7846032894772274,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.15167994962032783,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald05": {
+     "behalten": 0.394847317279831,
+     "eps_max": 1.512601633967238,
+     "eps_median": 0.8885464158019375,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2934102434758775,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "2|wald15": {
+     "behalten": 0.2542792246208057,
+     "eps_max": 3.2506560461549476,
+     "eps_median": 2.0770252779612974,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.39256409533203157,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|bruecken": {
+     "behalten": 0.6557375333917449,
+     "eps_max": 1.0700029999509946,
+     "eps_median": 0.560560073118502,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.22241094597782513,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gleich": {
+     "behalten": 0.6557375333917449,
+     "eps_max": 1.0700029999509946,
+     "eps_median": 0.560560073118502,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.22241094597782513,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gradterm": {
+     "behalten": 0.6544871650973321,
+     "eps_max": 0.8811050226787465,
+     "eps_median": 0.5534767964462262,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.17913903707017703,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|mischung": {
+     "behalten": 0.6474662562993793,
+     "eps_max": 0.7377193561106787,
+     "eps_median": 0.5433946486492353,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.06716810284010437,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|nachbarn": {
+     "behalten": 0.6338099908156952,
+     "eps_max": 0.8749594702646024,
+     "eps_median": 0.5592032378320372,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.04898266367386768,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|r": {
+     "behalten": 0.6533638100182444,
+     "eps_max": 0.9571857818685063,
+     "eps_median": 0.5448212678430072,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.11198310139950154,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald05": {
+     "behalten": 0.6183991958760623,
+     "eps_max": 0.9694856189884757,
+     "eps_median": 0.6012665703076469,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.18406683881739125,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald15": {
+     "behalten": 0.375388831350542,
+     "eps_max": 2.601186789783494,
+     "eps_median": 1.3474578181633163,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.24548845058806307,
+     "zerfallen": 0,
+     "ziehungen": 400
+    }
+   }
+  },
+  "dicht3": {
+   "info": {
+    "bruecken": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dreiecke_max": 23467,
+    "foster_fehler": 1.4210854715202004e-13,
+    "kanten_ohne_gemeinsame_nachbarn": 0.0007541551248753073,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.6754673759460408,
+      "gleich": 0.6754673759460408,
+      "gradterm": 0.6742849303375512,
+      "mischung": 0.032603896333773315,
+      "nachbarn": 0.0015465480996684215,
+      "r": 0.05332243306785462,
+      "wald05": 0.4519681376372631,
+      "wald15": 0.1497159449735414
+     },
+     "1": {
+      "bruecken": 0.4562561759674299,
+      "gleich": 0.4562561759674299,
+      "gradterm": 0.4546601672803163,
+      "mischung": 0.001063014056143437,
+      "nachbarn": 2.391811024588006e-06,
+      "r": 0.0028432818682758362,
+      "wald05": 0.20427519743929604,
+      "wald15": 0.022414864179320478
+     },
+     "2": {
+      "bruecken": 0.2083238598201788,
+      "gleich": 0.2083238598201788,
+      "gradterm": 0.2068696366535589,
+      "mischung": 1.1373212829679103e-06,
+      "nachbarn": 5.791043331656774e-12,
+      "r": 8.129089175467723e-06,
+      "wald05": 0.04179092826278631,
+      "wald15": 0.0005042295821654587
+     },
+     "4": {
+      "bruecken": 0.04336671500754792,
+      "gleich": 0.04336671500754792,
+      "gradterm": 0.04276323644397527,
+      "mischung": 1.285171780001085e-12,
+      "nachbarn": 3.312916891878797e-23,
+      "r": 6.571760365660105e-11,
+      "wald05": 0.0017438667441918776,
+      "wald15": 2.5333812071372836e-07
+     }
+    },
+    "m": [
+     3855,
+     4145
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 40,
+    "r_gradterm": {
+     "anzahl_quer": 3.0,
+     "gt_innen": 0.050015634771732334,
+     "gt_quer": 0.04955270148048606,
+     "gt_rang_quer": 0.4842534802814041,
+     "r_innen": 0.04951635857260232,
+     "r_quer": 0.36586182876115103,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9903559574967682,
+     "r_ueber_gt_quer": 7.387263321299191,
+     "rel_innen": 0.009737955763562194,
+     "rel_innen_max": 0.01920248472195716,
+     "rel_max": 0.8707855197746512,
+     "rel_median": 0.009739326560050532,
+     "rel_quer": 0.8646318724817992
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 3,
+     "gt_innen": 0.04889683959451401,
+     "gt_quer": 0.04957160342717258,
+     "gt_rang_quer": 0.5468608574014646,
+     "r_innen": 0.04847118047151744,
+     "r_quer": 0.3659278661041988,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9903507069132866,
+     "r_ueber_gt_quer": 7.3868397175571365,
+     "rel_innen": 0.009743309132164089,
+     "rel_innen_max": 0.019060670405434504,
+     "rel_max": 0.8665425668236385,
+     "rel_median": 0.009744388227592276,
+     "rel_quer": 0.8646241101423675
+    },
+    "waelder": [
+     22,
+     22,
+     21,
+     22,
+     21,
+     21,
+     22,
+     22,
+     22,
+     22,
+     21,
+     21,
+     21,
+     22,
+     22,
+     21,
+     22,
+     21,
+     21,
+     21,
+     21,
+     21,
+     21,
+     22,
+     22,
+     21,
+     21,
+     22,
+     21,
+     21,
+     22,
+     22,
+     22,
+     22,
+     21,
+     22,
+     22,
+     21,
+     21,
+     22
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.12480607023275349,
+     "eps_max": 9.178530164723458,
+     "eps_median": 1.863266409043036,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 363,
+     "ziehungen": 400
+    },
+    "0.5|gleich": {
+     "behalten": 0.12480607023275349,
+     "eps_max": 9.178530164723458,
+     "eps_median": 1.863266409043036,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 363,
+     "ziehungen": 400
+    },
+    "0.5|gradterm": {
+     "behalten": 0.12477512158536701,
+     "eps_max": 8.55313355661351,
+     "eps_median": 1.8263865587298809,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 351,
+     "ziehungen": 400
+    },
+    "0.5|mischung": {
+     "behalten": 0.1244241987732368,
+     "eps_max": 2.55762398710763,
+     "eps_median": 1.7736379200121797,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.4036171332050469,
+     "zerfallen": 278,
+     "ziehungen": 400
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.12366496850363123,
+     "eps_max": 2.624668767662463,
+     "eps_median": 1.809818268537827,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.26835613522754875,
+     "zerfallen": 254,
+     "ziehungen": 400
+    },
+    "0.5|r": {
+     "behalten": 0.1245562389393477,
+     "eps_max": 2.7431547563542367,
+     "eps_median": 1.7562791813648277,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.3638536778764701,
+     "zerfallen": 250,
+     "ziehungen": 400
+    },
+    "0.5|wald05": {
+     "behalten": 0.12289983202052325,
+     "eps_max": 5.618229845832573,
+     "eps_median": 2.0583320796265467,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 335,
+     "ziehungen": 400
+    },
+    "0.5|wald15": {
+     "behalten": 0.10050451749012232,
+     "eps_max": 10.313865241538448,
+     "eps_median": 5.205803550586049,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.6860594899396373,
+     "zerfallen": 365,
+     "ziehungen": 400
+    },
+    "1|bruecken": {
+     "behalten": 0.23399989374398877,
+     "eps_max": 4.34255533515562,
+     "eps_median": 1.217639320184332,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 194,
+     "ziehungen": 400
+    },
+    "1|gleich": {
+     "behalten": 0.23399989374398877,
+     "eps_max": 4.34255533515562,
+     "eps_median": 1.217639320184332,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 194,
+     "ziehungen": 400
+    },
+    "1|gradterm": {
+     "behalten": 0.23345617021669848,
+     "eps_max": 5.28068992032153,
+     "eps_median": 1.1938879857336349,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 186,
+     "ziehungen": 400
+    },
+    "1|mischung": {
+     "behalten": 0.23289960726076545,
+     "eps_max": 1.7551036210177395,
+     "eps_median": 1.1725525595772637,
+     "netze_mit_zerfall": 4,
+     "quer_median": 0.2545493944227715,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "1|nachbarn": {
+     "behalten": 0.23058328291028857,
+     "eps_max": 2.06279410096631,
+     "eps_median": 1.1945537580432537,
+     "netze_mit_zerfall": 3,
+     "quer_median": 0.19435591997728535,
+     "zerfallen": 3,
+     "ziehungen": 400
+    },
+    "1|r": {
+     "behalten": 0.23317756591030003,
+     "eps_max": 1.6982981856842487,
+     "eps_median": 1.1638513066453409,
+     "netze_mit_zerfall": 2,
+     "quer_median": 0.315932068641987,
+     "zerfallen": 3,
+     "ziehungen": 400
+    },
+    "1|wald05": {
+     "behalten": 0.22776758040148962,
+     "eps_max": 3.6263594200281535,
+     "eps_median": 1.325757463004094,
+     "netze_mit_zerfall": 38,
+     "quer_median": 0.5250265990694876,
+     "zerfallen": 89,
+     "ziehungen": 400
+    },
+    "1|wald15": {
+     "behalten": 0.1646752705495389,
+     "eps_max": 5.739159269451523,
+     "eps_median": 3.2554550867570082,
+     "netze_mit_zerfall": 23,
+     "quer_median": 0.45723155787174663,
+     "zerfallen": 29,
+     "ziehungen": 400
+    },
+    "2|bruecken": {
+     "behalten": 0.4131897468825156,
+     "eps_max": 2.7914110429454597,
+     "eps_median": 0.8755541937678708,
+     "netze_mit_zerfall": 34,
+     "quer_median": 0.38028944470662257,
+     "zerfallen": 89,
+     "ziehungen": 400
+    },
+    "2|gleich": {
+     "behalten": 0.4131897468825156,
+     "eps_max": 2.7914110429454597,
+     "eps_median": 0.8755541937678708,
+     "netze_mit_zerfall": 34,
+     "quer_median": 0.38028944470662257,
+     "zerfallen": 89,
+     "ziehungen": 400
+    },
+    "2|gradterm": {
+     "behalten": 0.41261989179153813,
+     "eps_max": 3.1037313910027304,
+     "eps_median": 0.8823157765816023,
+     "netze_mit_zerfall": 37,
+     "quer_median": 0.4166011221225945,
+     "zerfallen": 76,
+     "ziehungen": 400
+    },
+    "2|mischung": {
+     "behalten": 0.41072203771421184,
+     "eps_max": 1.2079808248303472,
+     "eps_median": 0.7930712505561339,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.17516281323609612,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|nachbarn": {
+     "behalten": 0.4053342568361859,
+     "eps_max": 1.3317800055650855,
+     "eps_median": 0.813298329847379,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1354206500662269,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|r": {
+     "behalten": 0.41157683131645806,
+     "eps_max": 1.143231464311114,
+     "eps_median": 0.7855026797173327,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2011639235994062,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald05": {
+     "behalten": 0.3953372833956206,
+     "eps_max": 2.122458613561684,
+     "eps_median": 0.9080857332990926,
+     "netze_mit_zerfall": 17,
+     "quer_median": 0.4177567282391087,
+     "zerfallen": 19,
+     "ziehungen": 400
+    },
+    "2|wald15": {
+     "behalten": 0.2536983542430286,
+     "eps_max": 3.197559605389383,
+     "eps_median": 2.0904588366947108,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.3110460171325148,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|bruecken": {
+     "behalten": 0.6554244179349661,
+     "eps_max": 1.9932052756587133,
+     "eps_median": 0.5918097022798549,
+     "netze_mit_zerfall": 10,
+     "quer_median": 0.3768970669182983,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "4|gleich": {
+     "behalten": 0.6554244179349661,
+     "eps_max": 1.9932052756587133,
+     "eps_median": 0.5918097022798549,
+     "netze_mit_zerfall": 10,
+     "quer_median": 0.3768970669182983,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "4|gradterm": {
+     "behalten": 0.6540835355590741,
+     "eps_max": 1.7078470784135211,
+     "eps_median": 0.5744474639500885,
+     "netze_mit_zerfall": 15,
+     "quer_median": 0.3660523135314323,
+     "zerfallen": 18,
+     "ziehungen": 400
+    },
+    "4|mischung": {
+     "behalten": 0.6509991115739837,
+     "eps_max": 0.8181244677587904,
+     "eps_median": 0.5408395293213779,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.11747318600465,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|nachbarn": {
+     "behalten": 0.6413856476210651,
+     "eps_max": 0.8756013565304581,
+     "eps_median": 0.5589193925869507,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.09323888582454624,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|r": {
+     "behalten": 0.6526072880826927,
+     "eps_max": 0.9035720590316401,
+     "eps_median": 0.5338120506050896,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.12813863897251393,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald05": {
+     "behalten": 0.6181779257517085,
+     "eps_max": 1.7314458640051988,
+     "eps_median": 0.611629129839095,
+     "netze_mit_zerfall": 2,
+     "quer_median": 0.27247486297062495,
+     "zerfallen": 2,
+     "ziehungen": 400
+    },
+    "4|wald15": {
+     "behalten": 0.3741775921856846,
+     "eps_max": 2.463573569489,
+     "eps_median": 1.3398091767743963,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.20177933986690744,
+     "zerfallen": 0,
+     "ziehungen": 400
+    }
+   }
+  },
+  "dreiecksfrei3": {
+   "info": {
+    "bruecken": [
+     0
+    ],
+    "dreiecke_max": 0,
+    "foster_fehler": 4.263256414560601e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 1.0,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.6200623976905943,
+      "gleich": 0.6200623976905943,
+      "gradterm": 0.629218354689046,
+      "mischung": 0.6200623976905943,
+      "nachbarn": 0.6200623976905943,
+      "r": 0.0654714002355862,
+      "wald05": 0.42459259095664714,
+      "wald15": 0.16896343493721463
+     },
+     "1": {
+      "bruecken": 0.3844773770298087,
+      "gleich": 0.3844773770298087,
+      "gradterm": 0.39591573787759,
+      "mischung": 0.3844773770298087,
+      "nachbarn": 0.3844773770298087,
+      "r": 0.004286504248808318,
+      "wald05": 0.18027886829527867,
+      "wald15": 0.02854864234578236
+     },
+     "2": {
+      "bruecken": 0.14757689196111984,
+      "gleich": 0.14757689196111984,
+      "gradterm": 0.15649645009351276,
+      "mischung": 0.14757689196111984,
+      "nachbarn": 0.14757689196111984,
+      "r": 1.8200413771611143e-05,
+      "wald05": 0.03240360898218112,
+      "wald15": 0.0008099912026559058
+     },
+     "4": {
+      "bruecken": 0.021778939040904038,
+      "gleich": 0.021778939040904038,
+      "gradterm": 0.024491138891871333,
+      "mischung": 0.021778939040904038,
+      "nachbarn": 0.021778939040904038,
+      "r": 3.312550614578525e-10,
+      "wald05": 0.001049993875070089,
+      "wald15": 6.560857483799605e-07
+     }
+    },
+    "m": [
+     1803,
+     1803
+    ],
+    "n": [
+     120,
+     120
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "anzahl_quer": 3.0,
+     "gt_innen": 0.06666666666666667,
+     "gt_quer": 0.06451612903225806,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.06555555555555556,
+     "r_quer": 0.37499999999999756,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833333333333343,
+     "r_ueber_gt_quer": 5.812499999999963,
+     "rel_innen": 0.016949152542371917,
+     "rel_innen_max": 0.01694915254238742,
+     "rel_max": 0.8279569892473108,
+     "rel_median": 0.016949152542371917,
+     "rel_quer": 0.8279569892473108
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 3,
+     "gt_innen": 0.06666666666666667,
+     "gt_quer": 0.06451612903225806,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.06555555555555556,
+     "r_quer": 0.37499999999999756,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833333333333343,
+     "r_ueber_gt_quer": 5.812499999999963,
+     "rel_innen": 0.016949152542371917,
+     "rel_innen_max": 0.01694915254238742,
+     "rel_max": 0.8279569892473108,
+     "rel_median": 0.016949152542371917,
+     "rel_quer": 0.8279569892473108
+    },
+    "waelder": [
+     16
+    ]
+   },
+   "q": {
+    "0.5": 287,
+    "1": 574,
+    "2": 1149,
+    "4": 2298
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.14727121464226292,
+     "eps_max": 7.884379851018171,
+     "eps_median": 1.8024739094757551,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 168,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.14727121464226292,
+     "eps_max": 7.884379851018171,
+     "eps_median": 1.8024739094757551,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 168,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.1472129783693844,
+     "eps_max": 8.21083542460747,
+     "eps_median": 1.7994202860601842,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 171,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.14727121464226292,
+     "eps_max": 7.884379851018171,
+     "eps_median": 1.8024739094757551,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 168,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.14727121464226292,
+     "eps_max": 7.884379851018171,
+     "eps_median": 1.8024739094757551,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 168,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.14689961175818086,
+     "eps_max": 2.612880468912163,
+     "eps_median": 1.7720927462256277,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47425474254743527,
+     "zerfallen": 148,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.14497226844148645,
+     "eps_max": 6.200381798955743,
+     "eps_median": 2.022027337152548,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 166,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.12095673876871876,
+     "eps_max": 7.970897245678469,
+     "eps_median": 4.700728626878828,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.7092737462606024,
+     "zerfallen": 169,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.27286189683860224,
+     "eps_max": 3.496534658956385,
+     "eps_median": 1.2036034695922102,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 81,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.27286189683860224,
+     "eps_max": 3.496534658956385,
+     "eps_median": 1.2036034695922102,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 81,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.2729645036051025,
+     "eps_max": 2.8109585132278436,
+     "eps_median": 1.2313522112328246,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 68,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.27286189683860224,
+     "eps_max": 3.496534658956385,
+     "eps_median": 1.2036034695922102,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 81,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.27286189683860224,
+     "eps_max": 3.496534658956385,
+     "eps_median": 1.2036034695922102,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 81,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.2719134775374375,
+     "eps_max": 1.760191509541876,
+     "eps_median": 1.1682641714130528,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2628726287262822,
+     "zerfallen": 2,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.26557127010537984,
+     "eps_max": 2.199937586996123,
+     "eps_median": 1.3140884835812996,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5548679329415535,
+     "zerfallen": 38,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.1975540765391015,
+     "eps_max": 4.859355948553626,
+     "eps_median": 2.8670266027723086,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5639106193909036,
+     "zerfallen": 13,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.47196616749861336,
+     "eps_max": 2.187111540253192,
+     "eps_median": 0.8290317365424539,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47693646649260235,
+     "zerfallen": 23,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.47196616749861336,
+     "eps_max": 2.187111540253192,
+     "eps_median": 0.8290317365424539,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47693646649260235,
+     "zerfallen": 23,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.4714503605102607,
+     "eps_max": 2.4267448668229,
+     "eps_median": 0.8394946048341507,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.4604003481288077,
+     "zerfallen": 23,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.47196616749861336,
+     "eps_max": 2.187111540253192,
+     "eps_median": 0.8290317365424539,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47693646649260235,
+     "zerfallen": 23,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.47196616749861336,
+     "eps_max": 2.187111540253192,
+     "eps_median": 0.8290317365424539,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47693646649260235,
+     "zerfallen": 23,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.469783693843594,
+     "eps_max": 1.118491834593606,
+     "eps_median": 0.7878586402549747,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.19678947877382122,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.4517526344980587,
+     "eps_max": 2.1148063274762636,
+     "eps_median": 0.8938841797077445,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3744444596594312,
+     "zerfallen": 6,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.30290072102052146,
+     "eps_max": 2.9213379895003815,
+     "eps_median": 1.8754963584342323,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.34465031124718,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.7197088186356075,
+     "eps_max": 1.6206028808534256,
+     "eps_median": 0.5755847207588348,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30765883376849423,
+     "zerfallen": 4,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 0.7197088186356075,
+     "eps_max": 1.6206028808534256,
+     "eps_median": 0.5755847207588348,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30765883376849423,
+     "zerfallen": 4,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.7208624514697728,
+     "eps_max": 1.7402186355508245,
+     "eps_median": 0.5772487392354226,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.40469973890339417,
+     "zerfallen": 7,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 0.7197088186356075,
+     "eps_max": 1.6206028808534256,
+     "eps_median": 0.5755847207588348,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30765883376849423,
+     "zerfallen": 4,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 0.7197088186356075,
+     "eps_max": 1.6206028808534256,
+     "eps_median": 0.5755847207588348,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30765883376849423,
+     "zerfallen": 4,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 0.7183333333333334,
+     "eps_max": 0.8731196891275668,
+     "eps_median": 0.5454053122013401,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.17145343777197,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.6831419855795897,
+     "eps_max": 1.1470397409627338,
+     "eps_median": 0.5986547607783343,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2257807173638652,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.44006932889628386,
+     "eps_max": 1.8140952957398877,
+     "eps_median": 1.2176964555407652,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2337871276041447,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "dreiecksfrei6": {
+   "info": {
+    "bruecken": [
+     0
+    ],
+    "dreiecke_max": 0,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 1.0,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.3847829935983806,
+      "gleich": 0.3847829935983806,
+      "gradterm": 0.3956192948155287,
+      "mischung": 0.3847829935983806,
+      "nachbarn": 0.3847829935983806,
+      "r": 0.04175816585894604,
+      "wald05": 0.25571336107188064,
+      "wald15": 0.12223906770603361
+     },
+     "1": {
+      "bruecken": 0.1480579521625314,
+      "gleich": 0.1480579521625314,
+      "gradterm": 0.15651462643033626,
+      "mischung": 0.1480579521625314,
+      "nachbarn": 0.1480579521625314,
+      "r": 0.0017437444159032465,
+      "wald05": 0.06538932303067799,
+      "wald15": 0.01494238967364027
+     },
+     "2": {
+      "bruecken": 0.02184832943378316,
+      "gleich": 0.02184832943378316,
+      "gradterm": 0.024417806259896653,
+      "mischung": 0.02184832943378316,
+      "nachbarn": 0.02184832943378316,
+      "r": 3.0071831597744136e-06,
+      "wald05": 0.0042554952042633334,
+      "wald15": 0.00022164588001995106
+     },
+     "4": {
+      "bruecken": 0.0004773494990471155,
+      "gleich": 0.0004773494990471155,
+      "gradterm": 0.0005962292625458481,
+      "mischung": 0.0004773494990471155,
+      "nachbarn": 0.0004773494990471155,
+      "r": 9.043150556430827e-12,
+      "wald05": 1.8109239433508233e-05,
+      "wald15": 4.912689612981854e-08
+     }
+    },
+    "m": [
+     1806,
+     1806
+    ],
+    "n": [
+     120,
+     120
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "anzahl_quer": 6.0,
+     "gt_innen": 0.06666666666666667,
+     "gt_quer": 0.06451612903225806,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.06555381400208983,
+     "r_quer": 0.21826018808777412,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833072100313481,
+     "r_ueber_gt_quer": 3.383032915360499,
+     "rel_innen": 0.016976169602295237,
+     "rel_innen_max": 0.01697616960230062,
+     "rel_max": 0.7044072508252734,
+     "rel_median": 0.016976169602295237,
+     "rel_quer": 0.7044072508252734
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 6,
+     "gt_innen": 0.06666666666666667,
+     "gt_quer": 0.06451612903225806,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.06555381400208983,
+     "r_quer": 0.21826018808777412,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833072100313481,
+     "r_ueber_gt_quer": 3.383032915360499,
+     "rel_innen": 0.016976169602295237,
+     "rel_innen_max": 0.01697616960230062,
+     "rel_max": 0.7044072508252734,
+     "rel_median": 0.016976169602295237,
+     "rel_quer": 0.7044072508252734
+    },
+    "waelder": [
+     16
+    ]
+   },
+   "q": {
+    "0.5": 287,
+    "1": 574,
+    "2": 1149,
+    "4": 2298
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.14685215946843855,
+     "eps_max": 3.6187429427347126,
+     "eps_median": 1.7898659575267895,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 154,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.14685215946843855,
+     "eps_max": 3.6187429427347126,
+     "eps_median": 1.7898659575267895,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 154,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.1468300110741971,
+     "eps_max": 4.230627383216131,
+     "eps_median": 1.7872030896867384,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 156,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.14685215946843855,
+     "eps_max": 3.6187429427347126,
+     "eps_median": 1.7898659575267895,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 154,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.14685215946843855,
+     "eps_max": 3.6187429427347126,
+     "eps_median": 1.7898659575267895,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 154,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.14648671096345514,
+     "eps_max": 2.62473303928571,
+     "eps_median": 1.7546401943529188,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3667586227029232,
+     "zerfallen": 132,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.14480897009966778,
+     "eps_max": 3.3054171603087914,
+     "eps_median": 1.9872742878758578,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.7461695439395908,
+     "zerfallen": 159,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.12054263565891471,
+     "eps_max": 7.268901867725976,
+     "eps_median": 4.6446708342799194,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.7231435936328441,
+     "zerfallen": 163,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.2724723145071982,
+     "eps_max": 3.3746421123962964,
+     "eps_median": 1.1805253303312253,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.475609756097561,
+     "zerfallen": 31,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.2724723145071982,
+     "eps_max": 3.3746421123962964,
+     "eps_median": 1.1805253303312253,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.475609756097561,
+     "zerfallen": 31,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.2724390919158361,
+     "eps_max": 2.8950259469092368,
+     "eps_median": 1.1743492980362067,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.4599303135888502,
+     "zerfallen": 28,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.2724723145071982,
+     "eps_max": 3.3746421123962964,
+     "eps_median": 1.1805253303312253,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.475609756097561,
+     "zerfallen": 31,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.2724723145071982,
+     "eps_max": 3.3746421123962964,
+     "eps_median": 1.1805253303312253,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.475609756097561,
+     "zerfallen": 31,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.27197397563676634,
+     "eps_max": 1.7231844446803146,
+     "eps_median": 1.1535534271064356,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2664827545941539,
+     "zerfallen": 5,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.2653239202657807,
+     "eps_max": 2.44172744082985,
+     "eps_median": 1.3314506881702615,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.39086666452412744,
+     "zerfallen": 14,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.19869324473975639,
+     "eps_max": 4.6275104721861275,
+     "eps_median": 2.9426026736640383,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47328159541387305,
+     "zerfallen": 10,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.47011627906976744,
+     "eps_max": 1.6776933064339645,
+     "eps_median": 0.8115506681378022,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 3,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.47011627906976744,
+     "eps_max": 1.6776933064339645,
+     "eps_median": 0.8115506681378022,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 3,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.47052879291251387,
+     "eps_max": 1.6377790191916906,
+     "eps_median": 0.8096816075051434,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3489991296779807,
+     "zerfallen": 5,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.47011627906976744,
+     "eps_max": 1.6776933064339645,
+     "eps_median": 0.8115506681378022,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 3,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.47011627906976744,
+     "eps_max": 1.6776933064339645,
+     "eps_median": 0.8115506681378022,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 3,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.4690171650055372,
+     "eps_max": 1.2420754421927516,
+     "eps_median": 0.7952748133095475,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.18629422509308777,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.4503073089700996,
+     "eps_max": 1.982825504629142,
+     "eps_median": 0.8706318989695673,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.30541356069197406,
+     "zerfallen": 2,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.30229512735326686,
+     "eps_max": 2.825908135161497,
+     "eps_median": 1.8593440582373333,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.3880774366326012,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.7188012181616833,
+     "eps_max": 1.496765813089266,
+     "eps_median": 0.5624565885198957,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 0.7188012181616833,
+     "eps_max": 1.496765813089266,
+     "eps_median": 0.5624565885198957,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.7187043189368771,
+     "eps_max": 1.1043969287266924,
+     "eps_median": 0.568857857055109,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2140992167101826,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 0.7188012181616833,
+     "eps_max": 1.496765813089266,
+     "eps_median": 0.5624565885198957,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 0.7188012181616833,
+     "eps_max": 1.496765813089266,
+     "eps_median": 0.5624565885198957,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.30983463881636214,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 0.7167054263565891,
+     "eps_max": 0.8495689468616696,
+     "eps_median": 0.546434212000122,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.16959404243483847,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.6825359911406423,
+     "eps_max": 0.9660971927299253,
+     "eps_median": 0.6104609151021018,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.18647523006121358,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.43909191583610196,
+     "eps_max": 1.777618319145263,
+     "eps_median": 1.238175455733601,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.24941739969061877,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "dreiecksfrei_zufall": {
+   "info": {
+    "bruecken": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dreiecke_max": 0,
+    "foster_fehler": 5.684341886080802e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 1.0,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.45346000983783646,
+      "gleich": 0.45346000983783646,
+      "gradterm": 0.46997074167578196,
+      "mischung": 0.45346000983783646,
+      "nachbarn": 0.45346000983783646,
+      "r": 0.04211684961488513,
+      "wald05": 0.29928793382617663,
+      "wald15": 0.12664551350483802
+     },
+     "1": {
+      "bruecken": 0.20562598052213074,
+      "gleich": 0.20562598052213074,
+      "gradterm": 0.2208724980312846,
+      "mischung": 0.20562598052213074,
+      "nachbarn": 0.20562598052213074,
+      "r": 0.0017738290214828498,
+      "wald05": 0.08957326733394187,
+      "wald15": 0.016039086090904108
+     },
+     "2": {
+      "bruecken": 0.04234518280625368,
+      "gleich": 0.04234518280625368,
+      "gradterm": 0.04885421285857371,
+      "mischung": 0.04234518280625368,
+      "nachbarn": 0.04234518280625368,
+      "r": 3.1653291585059075e-06,
+      "wald05": 0.008041653258167419,
+      "wald15": 0.0002582572152465836
+     },
+     "4": {
+      "bruecken": 0.001790440876914582,
+      "gleich": 0.001790440876914582,
+      "gradterm": 0.0023833361827591995,
+      "mischung": 0.001790440876914582,
+      "nachbarn": 0.001790440876914582,
+      "r": 9.959611330110205e-12,
+      "wald05": 6.452116127820554e-05,
+      "wald15": 6.643725812822109e-08
+     }
+    },
+    "m": [
+     1916,
+     2071
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 40,
+    "r_gradterm": {
+     "anzahl_quer": 3.0,
+     "gt_innen": 0.0981502050580998,
+     "gt_quer": 0.09855997041351733,
+     "gt_rang_quer": 0.43595950996261723,
+     "r_innen": 0.09749101671012202,
+     "r_quer": 0.39677636031371066,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9914971548285195,
+     "r_ueber_gt_quer": 4.037857765087349,
+     "rel_innen": 0.008582593657099704,
+     "rel_innen_max": 0.03666922987363609,
+     "rel_max": 0.7779007199862203,
+     "rel_median": 0.008590545502201393,
+     "rel_quer": 0.7523420311994422
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 3,
+     "gt_innen": 0.09821428571428571,
+     "gt_quer": 0.10101010101010101,
+     "gt_rang_quer": 0.4376970300315248,
+     "r_innen": 0.09785579727622565,
+     "r_quer": 0.39688164853820457,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9912784553977649,
+     "r_ueber_gt_quer": 3.9291283205282252,
+     "rel_innen": 0.008806485238647027,
+     "rel_innen_max": 0.034340939330906296,
+     "rel_max": 0.7985766206733971,
+     "rel_median": 0.008815271114495885,
+     "rel_quer": 0.7454906232572314
+    },
+    "waelder": [
+     11,
+     12,
+     12,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     12,
+     11,
+     12,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     12,
+     11,
+     11,
+     11,
+     12,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     12,
+     11
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.23283181477298406,
+     "eps_max": 4.153132368340753,
+     "eps_median": 1.8024565962649284,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 359,
+     "ziehungen": 400
+    },
+    "0.5|gleich": {
+     "behalten": 0.23283181477298406,
+     "eps_max": 4.153132368340753,
+     "eps_median": 1.8024565962649284,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 359,
+     "ziehungen": 400
+    },
+    "0.5|gradterm": {
+     "behalten": 0.23256466016756025,
+     "eps_max": 5.281388634921317,
+     "eps_median": 1.8032880296520208,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 328,
+     "ziehungen": 400
+    },
+    "0.5|mischung": {
+     "behalten": 0.23283181477298406,
+     "eps_max": 4.153132368340753,
+     "eps_median": 1.8024565962649284,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 359,
+     "ziehungen": 400
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.23283181477298406,
+     "eps_max": 4.153132368340753,
+     "eps_median": 1.8024565962649284,
+     "netze_mit_zerfall": 40,
+     "quer_median": 1.0,
+     "zerfallen": 359,
+     "ziehungen": 400
+    },
+    "0.5|r": {
+     "behalten": 0.23217537686696033,
+     "eps_max": 2.593748843525585,
+     "eps_median": 1.7756885989875135,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.3669001899577143,
+     "zerfallen": 285,
+     "ziehungen": 400
+    },
+    "0.5|wald05": {
+     "behalten": 0.22874222452708295,
+     "eps_max": 5.401957022205956,
+     "eps_median": 1.9835819050601058,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.7227801193235122,
+     "zerfallen": 351,
+     "ziehungen": 400
+    },
+    "0.5|wald15": {
+     "behalten": 0.18973808755150745,
+     "eps_max": 7.159950705353403,
+     "eps_median": 4.067787224114486,
+     "netze_mit_zerfall": 40,
+     "quer_median": 0.548452567645185,
+     "zerfallen": 370,
+     "ziehungen": 400
+    },
+    "1|bruecken": {
+     "behalten": 0.4117134143985586,
+     "eps_max": 3.672795954392808,
+     "eps_median": 1.2069757642206869,
+     "netze_mit_zerfall": 34,
+     "quer_median": 0.3795597484276729,
+     "zerfallen": 84,
+     "ziehungen": 400
+    },
+    "1|gleich": {
+     "behalten": 0.4117134143985586,
+     "eps_max": 3.672795954392808,
+     "eps_median": 1.2069757642206869,
+     "netze_mit_zerfall": 34,
+     "quer_median": 0.3795597484276729,
+     "zerfallen": 84,
+     "ziehungen": 400
+    },
+    "1|gradterm": {
+     "behalten": 0.4107041896307679,
+     "eps_max": 3.072903490473794,
+     "eps_median": 1.1867721844307872,
+     "netze_mit_zerfall": 38,
+     "quer_median": 0.4190965275870935,
+     "zerfallen": 87,
+     "ziehungen": 400
+    },
+    "1|mischung": {
+     "behalten": 0.4117134143985586,
+     "eps_max": 3.672795954392808,
+     "eps_median": 1.2069757642206869,
+     "netze_mit_zerfall": 34,
+     "quer_median": 0.3795597484276729,
+     "zerfallen": 84,
+     "ziehungen": 400
+    },
+    "1|nachbarn": {
+     "behalten": 0.4117134143985586,
+     "eps_max": 3.672795954392808,
+     "eps_median": 1.2069757642206869,
+     "netze_mit_zerfall": 34,
+     "quer_median": 0.3795597484276729,
+     "zerfallen": 84,
+     "ziehungen": 400
+    },
+    "1|r": {
+     "behalten": 0.41010104631913985,
+     "eps_max": 1.6379979405109517,
+     "eps_median": 1.1690016165078758,
+     "netze_mit_zerfall": 5,
+     "quer_median": 0.26519367351100065,
+     "zerfallen": 5,
+     "ziehungen": 400
+    },
+    "1|wald05": {
+     "behalten": 0.3994507376865462,
+     "eps_max": 3.051817648953593,
+     "eps_median": 1.3107932192980016,
+     "netze_mit_zerfall": 27,
+     "quer_median": 0.4516344918980063,
+     "zerfallen": 40,
+     "ziehungen": 400
+    },
+    "1|wald15": {
+     "behalten": 0.3012965957575986,
+     "eps_max": 4.3588519350443455,
+     "eps_median": 2.6135062207862276,
+     "netze_mit_zerfall": 24,
+     "quer_median": 0.3980769317017605,
+     "zerfallen": 39,
+     "ziehungen": 400
+    },
+    "2|bruecken": {
+     "behalten": 0.6540012525566488,
+     "eps_max": 1.6997660141577824,
+     "eps_median": 0.8318183098599381,
+     "netze_mit_zerfall": 9,
+     "quer_median": 0.36558124901683176,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "2|gleich": {
+     "behalten": 0.6540012525566488,
+     "eps_max": 1.6997660141577824,
+     "eps_median": 0.8318183098599381,
+     "netze_mit_zerfall": 9,
+     "quer_median": 0.36558124901683176,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "2|gradterm": {
+     "behalten": 0.650609209084503,
+     "eps_max": 1.8431477435542898,
+     "eps_median": 0.8112817119193333,
+     "netze_mit_zerfall": 11,
+     "quer_median": 0.34825501607670184,
+     "zerfallen": 15,
+     "ziehungen": 400
+    },
+    "2|mischung": {
+     "behalten": 0.6540012525566488,
+     "eps_max": 1.6997660141577824,
+     "eps_median": 0.8318183098599381,
+     "netze_mit_zerfall": 9,
+     "quer_median": 0.36558124901683176,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "2|nachbarn": {
+     "behalten": 0.6540012525566488,
+     "eps_max": 1.6997660141577824,
+     "eps_median": 0.8318183098599381,
+     "netze_mit_zerfall": 9,
+     "quer_median": 0.36558124901683176,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "2|r": {
+     "behalten": 0.650177715998413,
+     "eps_max": 1.1101237106369357,
+     "eps_median": 0.796076555599207,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.19081270214701412,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald05": {
+     "behalten": 0.6265051468438473,
+     "eps_max": 1.3874471910013337,
+     "eps_median": 0.8822958361290153,
+     "netze_mit_zerfall": 4,
+     "quer_median": 0.3118191514703237,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "2|wald15": {
+     "behalten": 0.442830847896374,
+     "eps_max": 2.590881836805134,
+     "eps_median": 1.6820478748228025,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.274700617472764,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|bruecken": {
+     "behalten": 0.8799101006035641,
+     "eps_max": 1.0294752289719487,
+     "eps_median": 0.564786500582949,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.24667767555241019,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gleich": {
+     "behalten": 0.8799101006035641,
+     "eps_max": 1.0294752289719487,
+     "eps_median": 0.564786500582949,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.24667767555241019,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gradterm": {
+     "behalten": 0.8759570204118532,
+     "eps_max": 1.5715940753374014,
+     "eps_median": 0.5552797064587781,
+     "netze_mit_zerfall": 2,
+     "quer_median": 0.24317470134165534,
+     "zerfallen": 2,
+     "ziehungen": 400
+    },
+    "4|mischung": {
+     "behalten": 0.8799101006035641,
+     "eps_max": 1.0294752289719487,
+     "eps_median": 0.564786500582949,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.24667767555241019,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|nachbarn": {
+     "behalten": 0.8799101006035641,
+     "eps_max": 1.0294752289719487,
+     "eps_median": 0.564786500582949,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.24667767555241019,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|r": {
+     "behalten": 0.8750447481943445,
+     "eps_max": 0.8317624724864796,
+     "eps_median": 0.5380441436979975,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1478715531395815,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald05": {
+     "behalten": 0.8463753733351461,
+     "eps_max": 1.1411333500416574,
+     "eps_median": 0.5998023149698296,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.23706646002062198,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald15": {
+     "behalten": 0.6116562706357858,
+     "eps_max": 1.8170628683970724,
+     "eps_median": 1.0889752977234444,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.21015488676247163,
+     "zerfallen": 0,
+     "ziehungen": 400
+    }
+   }
+  },
+  "hallen": {
+   "info": {
+    "bruecken": [
+     1
+    ],
+    "dreiecke_max": 0,
+    "foster_fehler": 5.684341886080802e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 1.0,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.0,
+      "gleich": 0.22988381546455802,
+      "gradterm": 0.26536235341942754,
+      "mischung": 0.22988381546455802,
+      "nachbarn": 0.22988381546455802,
+      "r": 0.06925008988914713,
+      "wald05": 0.18331841253462397,
+      "wald15": 0.1250955411047561
+     },
+     "1": {
+      "bruecken": 0.0,
+      "gleich": 0.052846568612542964,
+      "gradterm": 0.07041717861229717,
+      "mischung": 0.052846568612542964,
+      "nachbarn": 0.052846568612542964,
+      "r": 0.0047955749496549575,
+      "wald05": 0.03360564037421458,
+      "wald15": 0.01564889440429172
+     },
+     "2": {
+      "bruecken": 0.0,
+      "gleich": 0.002800517480270545,
+      "gradterm": 0.004971006560116453,
+      "mischung": 0.002800517480270545,
+      "nachbarn": 0.002800517480270545,
+      "r": 2.3113688285120562e-05,
+      "wald05": 0.0011329598727681483,
+      "wald15": 0.00024585024043280305
+     },
+     "4": {
+      "bruecken": 0.0,
+      "gleich": 7.821172677640768e-06,
+      "gradterm": 2.464912895516901e-05,
+      "mischung": 7.821172677640768e-06,
+      "nachbarn": 7.821172677640768e-06,
+      "r": 5.315579500304546e-10,
+      "wald05": 1.2794958433503606e-06,
+      "wald15": 6.020574812953328e-08
+     }
+    },
+    "m": [
+     361,
+     361
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "anzahl_quer": 1.0,
+     "gt_innen": 0.5,
+     "gt_quer": 0.5,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.5255688647023238,
+     "r_quer": 0.9999999999999964,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 1.014481605140522,
+     "r_ueber_gt_quer": 1.999999999999993,
+     "rel_innen": 0.031964926445638184,
+     "rel_innen_max": 0.19435050082483327,
+     "rel_max": 0.4999999999999982,
+     "rel_median": 0.031964926445638364,
+     "rel_quer": 0.4999999999999982
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 1,
+     "gt_innen": 0.5,
+     "gt_quer": 0.5,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.5255688647023238,
+     "r_quer": 0.9999999999999964,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 1.014481605140522,
+     "r_ueber_gt_quer": 1.999999999999993,
+     "rel_innen": 0.031964926445638184,
+     "rel_innen_max": 0.19435050082483327,
+     "rel_max": 0.4999999999999982,
+     "rel_median": 0.031964926445638364,
+     "rel_quer": 0.4999999999999982
+    },
+    "waelder": [
+     3
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.7709002770083103,
+     "eps_max": 3.3577633852878854,
+     "eps_median": 1.874921315003774,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.0,
+     "zerfallen": 177,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.769376731301939,
+     "eps_max": 3.0259188881259913,
+     "eps_median": 1.9173069811821886,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.36226415094339615,
+     "zerfallen": 180,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.7643213296398892,
+     "eps_max": 3.337611249860304,
+     "eps_median": 1.9252974324768806,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.509433962264151,
+     "zerfallen": 166,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.769376731301939,
+     "eps_max": 3.0259188881259913,
+     "eps_median": 1.9173069811821886,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.36226415094339615,
+     "zerfallen": 180,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.769376731301939,
+     "eps_max": 3.0259188881259913,
+     "eps_median": 1.9173069811821886,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.36226415094339615,
+     "zerfallen": 180,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.7665512465373961,
+     "eps_max": 3.1895234124668663,
+     "eps_median": 1.8854892418089464,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5018867924528359,
+     "zerfallen": 166,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.7618559556786703,
+     "eps_max": 3.4812606105183557,
+     "eps_median": 1.9606922019950124,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.40961789435427143,
+     "zerfallen": 177,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.7118282548476454,
+     "eps_max": 4.971760966851692,
+     "eps_median": 2.475362907514338,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.44605735531203816,
+     "zerfallen": 189,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.9475346260387812,
+     "eps_max": 2.19836394322835,
+     "eps_median": 1.281855413329781,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.0,
+     "zerfallen": 9,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.9462742382271468,
+     "eps_max": 2.1732847954602317,
+     "eps_median": 1.294715859978329,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.36226415094339615,
+     "zerfallen": 17,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.9423684210526315,
+     "eps_max": 2.1010258106736908,
+     "eps_median": 1.2823293371490927,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.509433962264151,
+     "zerfallen": 15,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.9462742382271468,
+     "eps_max": 2.1732847954602317,
+     "eps_median": 1.294715859978329,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.36226415094339615,
+     "zerfallen": 17,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.9462742382271468,
+     "eps_max": 2.1732847954602317,
+     "eps_median": 1.294715859978329,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.36226415094339615,
+     "zerfallen": 17,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.9459418282548475,
+     "eps_max": 1.7509451221248233,
+     "eps_median": 1.2473642936167868,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3141509433962313,
+     "zerfallen": 3,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.9397229916897507,
+     "eps_max": 2.3718817386411972,
+     "eps_median": 1.3157062113772007,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.40961789435427143,
+     "zerfallen": 11,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.8849584487534626,
+     "eps_max": 3.2987232769066424,
+     "eps_median": 1.633897609884119,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2769713223439809,
+     "zerfallen": 14,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.9976177285318559,
+     "eps_max": 1.452674446166732,
+     "eps_median": 0.8662810540152993,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.9973684210526315,
+     "eps_max": 1.5554506842848594,
+     "eps_median": 0.8739488261464199,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.318546484190656,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.9964681440443214,
+     "eps_max": 1.3094744953267625,
+     "eps_median": 0.8748402202673885,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2449268522888155,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.9973684210526315,
+     "eps_max": 1.5554506842848594,
+     "eps_median": 0.8739488261464199,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.318546484190656,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.9973684210526315,
+     "eps_max": 1.5554506842848594,
+     "eps_median": 0.8739488261464199,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.318546484190656,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.9968836565096953,
+     "eps_max": 1.369647913694645,
+     "eps_median": 0.839712049156772,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.22085889570552597,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.9957063711911357,
+     "eps_max": 1.3626428767698986,
+     "eps_median": 0.8836176136073465,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2616741010093532,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.974584487534626,
+     "eps_max": 2.0991302255530284,
+     "eps_median": 1.1224391875314552,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.27663011013177896,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.9999861495844875,
+     "eps_max": 0.9984379540964767,
+     "eps_median": 0.592431056071328,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 1.0,
+     "eps_max": 1.2516712028653725,
+     "eps_median": 0.589509730875766,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1922623260202878,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.9999722991689751,
+     "eps_max": 1.0609731026277087,
+     "eps_median": 0.5850370539642004,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2267044114177872,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 1.0,
+     "eps_max": 1.2516712028653725,
+     "eps_median": 0.589509730875766,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1922623260202878,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 1.0,
+     "eps_max": 1.2516712028653725,
+     "eps_median": 0.589509730875766,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1922623260202878,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 1.0,
+     "eps_max": 0.8241174519555934,
+     "eps_median": 0.5837772173260359,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1549893842887442,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.9999861495844875,
+     "eps_max": 0.9314069308069075,
+     "eps_median": 0.606621611541747,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.18803310311049826,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.9985318559556786,
+     "eps_max": 1.28934918697988,
+     "eps_median": 0.7580148087374834,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.15626754923210484,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "knoten": {
+   "info": {
+    "bruecken": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dreiecke_max": 14660,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.0028472222222222223,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "1": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "2": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "4": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     }
+    },
+    "m": [
+     3600,
+     3600
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 40,
+    "r_gradterm": {
+     "rel_max": 0.031092123499436707,
+     "rel_median": 0.004978608708392418
+    },
+    "r_gradterm_netz0": {
+     "rel_max": 0.03136923361477375,
+     "rel_median": 0.005032721886912319
+    },
+    "waelder": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     21,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.1370472222222222,
+     "eps_max": 3.573444130083068,
+     "eps_median": 1.9414608063062782,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 397,
+     "ziehungen": 400
+    },
+    "0.5|gleich": {
+     "behalten": 0.1370472222222222,
+     "eps_max": 3.573444130083068,
+     "eps_median": 1.9414608063062782,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 397,
+     "ziehungen": 400
+    },
+    "0.5|gradterm": {
+     "behalten": 0.13615833333333335,
+     "eps_max": 2.7073952859969923,
+     "eps_median": 1.7600893495824474,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 346,
+     "ziehungen": 400
+    },
+    "0.5|mischung": {
+     "behalten": 0.13569027777777776,
+     "eps_max": 3.472464621101155,
+     "eps_median": 1.8482697069972467,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 345,
+     "ziehungen": 400
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.13184374999999998,
+     "eps_max": 3.3785409728217406,
+     "eps_median": 2.0975625776419395,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 312,
+     "ziehungen": 400
+    },
+    "0.5|r": {
+     "behalten": 0.13619027777777779,
+     "eps_max": 2.7439884217560255,
+     "eps_median": 1.7712473710057988,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 332,
+     "ziehungen": 400
+    },
+    "0.5|wald05": {
+     "behalten": 0.1349798611111111,
+     "eps_max": 4.0560735126060035,
+     "eps_median": 2.172354155657536,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 385,
+     "ziehungen": 400
+    },
+    "0.5|wald15": {
+     "behalten": 0.11029652777777776,
+     "eps_max": 10.289307047669443,
+     "eps_median": 5.297455122959599,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 395,
+     "ziehungen": 400
+    },
+    "1|bruecken": {
+     "behalten": 0.25506805555555556,
+     "eps_max": 2.474707969593397,
+     "eps_median": 1.2945639419046326,
+     "netze_mit_zerfall": 34,
+     "quer_median": null,
+     "zerfallen": 58,
+     "ziehungen": 400
+    },
+    "1|gleich": {
+     "behalten": 0.25506805555555556,
+     "eps_max": 2.474707969593397,
+     "eps_median": 1.2945639419046326,
+     "netze_mit_zerfall": 34,
+     "quer_median": null,
+     "zerfallen": 58,
+     "ziehungen": 400
+    },
+    "1|gradterm": {
+     "behalten": 0.2520458333333333,
+     "eps_max": 1.818856049837609,
+     "eps_median": 1.1770221131701883,
+     "netze_mit_zerfall": 7,
+     "quer_median": null,
+     "zerfallen": 7,
+     "ziehungen": 400
+    },
+    "1|mischung": {
+     "behalten": 0.2504659722222222,
+     "eps_max": 1.976942757435837,
+     "eps_median": 1.2301666563806934,
+     "netze_mit_zerfall": 8,
+     "quer_median": null,
+     "zerfallen": 10,
+     "ziehungen": 400
+    },
+    "1|nachbarn": {
+     "behalten": 0.2387909722222222,
+     "eps_max": 2.3351789595216514,
+     "eps_median": 1.3709734179194952,
+     "netze_mit_zerfall": 13,
+     "quer_median": null,
+     "zerfallen": 14,
+     "ziehungen": 400
+    },
+    "1|r": {
+     "behalten": 0.25237638888888886,
+     "eps_max": 1.664923733568798,
+     "eps_median": 1.172095936693571,
+     "netze_mit_zerfall": 11,
+     "quer_median": null,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "1|wald05": {
+     "behalten": 0.24806666666666666,
+     "eps_max": 2.5005294761578893,
+     "eps_median": 1.456861115899378,
+     "netze_mit_zerfall": 26,
+     "quer_median": null,
+     "zerfallen": 42,
+     "ziehungen": 400
+    },
+    "1|wald15": {
+     "behalten": 0.18042291666666663,
+     "eps_max": 5.053088360066203,
+     "eps_median": 3.3207268519578568,
+     "netze_mit_zerfall": 33,
+     "quer_median": null,
+     "zerfallen": 52,
+     "ziehungen": 400
+    },
+    "2|bruecken": {
+     "behalten": 0.44530972222222226,
+     "eps_max": 1.6047100084510557,
+     "eps_median": 0.8628910763598104,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|gleich": {
+     "behalten": 0.44530972222222226,
+     "eps_max": 1.6047100084510557,
+     "eps_median": 0.8628910763598104,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|gradterm": {
+     "behalten": 0.4364166666666667,
+     "eps_max": 1.2034957081453959,
+     "eps_median": 0.7974263280821065,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|mischung": {
+     "behalten": 0.4329361111111112,
+     "eps_max": 1.3361098810089302,
+     "eps_median": 0.8255305557086485,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|nachbarn": {
+     "behalten": 0.4019354166666666,
+     "eps_max": 1.3885949357767133,
+     "eps_median": 0.9203367326411959,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|r": {
+     "behalten": 0.4367090277777778,
+     "eps_max": 1.0985638608959323,
+     "eps_median": 0.7889934139449686,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald05": {
+     "behalten": 0.42578125,
+     "eps_max": 1.5584129945894336,
+     "eps_median": 0.9454524150930508,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "2|wald15": {
+     "behalten": 0.2769534722222222,
+     "eps_max": 4.101847952703471,
+     "eps_median": 2.1410469350031023,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|bruecken": {
+     "behalten": 0.6922138888888889,
+     "eps_max": 1.1020660043785098,
+     "eps_median": 0.5961351177253776,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "4|gleich": {
+     "behalten": 0.6922138888888889,
+     "eps_max": 1.1020660043785098,
+     "eps_median": 0.5961351177253776,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "4|gradterm": {
+     "behalten": 0.6728402777777778,
+     "eps_max": 0.8638479725089239,
+     "eps_median": 0.547272919512641,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|mischung": {
+     "behalten": 0.6682611111111112,
+     "eps_max": 0.8899797439960198,
+     "eps_median": 0.5663143030587452,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|nachbarn": {
+     "behalten": 0.6084708333333333,
+     "eps_max": 0.8760097205325561,
+     "eps_median": 0.6260222124491873,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|r": {
+     "behalten": 0.6736736111111111,
+     "eps_max": 0.8169334896521387,
+     "eps_median": 0.5521469364083149,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald05": {
+     "behalten": 0.653607638888889,
+     "eps_max": 1.301954725914697,
+     "eps_median": 0.6503857234799579,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald15": {
+     "behalten": 0.40556875,
+     "eps_max": 2.1914748837696676,
+     "eps_median": 1.3958536993047526,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    }
+   }
+  },
+  "punktnetz": {
+   "info": {
+    "bruecken": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dreiecke_max": 38283,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.0,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "1": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "2": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "4": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     }
+    },
+    "m": [
+     4000,
+     4000
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 40,
+    "r_gradterm": {
+     "rel_max": 0.0698411116187991,
+     "rel_median": 0.01189436167114941
+    },
+    "r_gradterm_netz0": {
+     "rel_max": 0.055555555555555414,
+     "rel_median": 0.011387152617224077
+    },
+    "waelder": [
+     23,
+     23,
+     23,
+     23,
+     23,
+     22,
+     23,
+     23,
+     22,
+     23,
+     25,
+     24,
+     23,
+     25,
+     23,
+     24,
+     22,
+     23,
+     23,
+     23,
+     23,
+     24,
+     23,
+     22,
+     23,
+     23,
+     23,
+     23,
+     23,
+     23,
+     22,
+     23,
+     24,
+     23,
+     23,
+     24,
+     23,
+     22,
+     22,
+     23
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.12418624999999998,
+     "eps_max": 3.4122419497813787,
+     "eps_median": 1.9746300354471573,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 380,
+     "ziehungen": 400
+    },
+    "0.5|gleich": {
+     "behalten": 0.12418624999999998,
+     "eps_max": 3.4122419497813787,
+     "eps_median": 1.9746300354471573,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 380,
+     "ziehungen": 400
+    },
+    "0.5|gradterm": {
+     "behalten": 0.12353562499999998,
+     "eps_max": 2.822510921942825,
+     "eps_median": 1.7667457615990718,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 257,
+     "ziehungen": 400
+    },
+    "0.5|mischung": {
+     "behalten": 0.12399562500000001,
+     "eps_max": 3.222835958879948,
+     "eps_median": 1.8292882910075254,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 343,
+     "ziehungen": 400
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.123308125,
+     "eps_max": 2.853855097870614,
+     "eps_median": 1.8631684608320351,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 305,
+     "ziehungen": 400
+    },
+    "0.5|r": {
+     "behalten": 0.12359062500000001,
+     "eps_max": 2.664261582342377,
+     "eps_median": 1.7715569814367278,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 278,
+     "ziehungen": 400
+    },
+    "0.5|wald05": {
+     "behalten": 0.1222775,
+     "eps_max": 3.5138895479587653,
+     "eps_median": 2.115555930379127,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 359,
+     "ziehungen": 400
+    },
+    "0.5|wald15": {
+     "behalten": 0.099840625,
+     "eps_max": 9.609980625035561,
+     "eps_median": 5.266227684526615,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 368,
+     "ziehungen": 400
+    },
+    "1|bruecken": {
+     "behalten": 0.23287062499999997,
+     "eps_max": 2.6241841743581977,
+     "eps_median": 1.2987422605052723,
+     "netze_mit_zerfall": 30,
+     "quer_median": null,
+     "zerfallen": 65,
+     "ziehungen": 400
+    },
+    "1|gleich": {
+     "behalten": 0.23287062499999997,
+     "eps_max": 2.6241841743581977,
+     "eps_median": 1.2987422605052723,
+     "netze_mit_zerfall": 30,
+     "quer_median": null,
+     "zerfallen": 65,
+     "ziehungen": 400
+    },
+    "1|gradterm": {
+     "behalten": 0.23069062499999998,
+     "eps_max": 1.8665005571644073,
+     "eps_median": 1.172892158836731,
+     "netze_mit_zerfall": 6,
+     "quer_median": null,
+     "zerfallen": 6,
+     "ziehungen": 400
+    },
+    "1|mischung": {
+     "behalten": 0.23202750000000003,
+     "eps_max": 1.9673545523419635,
+     "eps_median": 1.2095760365266792,
+     "netze_mit_zerfall": 12,
+     "quer_median": null,
+     "zerfallen": 12,
+     "ziehungen": 400
+    },
+    "1|nachbarn": {
+     "behalten": 0.229909375,
+     "eps_max": 1.8384610268203874,
+     "eps_median": 1.2051815365919016,
+     "netze_mit_zerfall": 4,
+     "quer_median": null,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "1|r": {
+     "behalten": 0.230845,
+     "eps_max": 1.6817362360791792,
+     "eps_median": 1.1743589916918633,
+     "netze_mit_zerfall": 4,
+     "quer_median": null,
+     "zerfallen": 5,
+     "ziehungen": 400
+    },
+    "1|wald05": {
+     "behalten": 0.22636500000000004,
+     "eps_max": 2.090400487501432,
+     "eps_median": 1.403659734113346,
+     "netze_mit_zerfall": 23,
+     "quer_median": null,
+     "zerfallen": 38,
+     "ziehungen": 400
+    },
+    "1|wald15": {
+     "behalten": 0.1635875,
+     "eps_max": 5.61706037803034,
+     "eps_median": 3.2729976684148925,
+     "netze_mit_zerfall": 17,
+     "quer_median": null,
+     "zerfallen": 28,
+     "ziehungen": 400
+    },
+    "2|bruecken": {
+     "behalten": 0.41149249999999993,
+     "eps_max": 2.368820139884596,
+     "eps_median": 0.8758696726718236,
+     "netze_mit_zerfall": 2,
+     "quer_median": null,
+     "zerfallen": 2,
+     "ziehungen": 400
+    },
+    "2|gleich": {
+     "behalten": 0.41149249999999993,
+     "eps_max": 2.368820139884596,
+     "eps_median": 0.8758696726718236,
+     "netze_mit_zerfall": 2,
+     "quer_median": null,
+     "zerfallen": 2,
+     "ziehungen": 400
+    },
+    "2|gradterm": {
+     "behalten": 0.405388125,
+     "eps_max": 1.217603054055067,
+     "eps_median": 0.7923610712417488,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|mischung": {
+     "behalten": 0.4092975,
+     "eps_max": 1.2895957868258474,
+     "eps_median": 0.8226259999384973,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|nachbarn": {
+     "behalten": 0.40307437500000004,
+     "eps_max": 1.2998593282566624,
+     "eps_median": 0.8223548334715668,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|r": {
+     "behalten": 0.4057474999999999,
+     "eps_max": 1.157340648047037,
+     "eps_median": 0.7851842237844573,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald05": {
+     "behalten": 0.39359125,
+     "eps_max": 1.9786750101744124,
+     "eps_median": 0.9402448040940657,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald15": {
+     "behalten": 0.25287,
+     "eps_max": 3.403746169381167,
+     "eps_median": 2.09726053052789,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|bruecken": {
+     "behalten": 0.6535856250000001,
+     "eps_max": 1.1173137817297274,
+     "eps_median": 0.601355431781678,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gleich": {
+     "behalten": 0.6535856250000001,
+     "eps_max": 1.1173137817297274,
+     "eps_median": 0.601355431781678,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gradterm": {
+     "behalten": 0.64019875,
+     "eps_max": 0.9145746416079203,
+     "eps_median": 0.5393056409829176,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|mischung": {
+     "behalten": 0.6484637500000001,
+     "eps_max": 0.8314703589035002,
+     "eps_median": 0.5617851957469441,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|nachbarn": {
+     "behalten": 0.6344306249999999,
+     "eps_max": 0.975102085270295,
+     "eps_median": 0.5564176401678519,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|r": {
+     "behalten": 0.64115875,
+     "eps_max": 0.8418054209265893,
+     "eps_median": 0.5383999589517134,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald05": {
+     "behalten": 0.6159075,
+     "eps_max": 1.5229735774597146,
+     "eps_median": 0.6409947090782886,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald15": {
+     "behalten": 0.372901875,
+     "eps_max": 2.319724695505527,
+     "eps_median": 1.364135919931767,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    }
+   }
+  },
+  "voll1": {
+   "info": {
+    "bruecken": [
+     1
+    ],
+    "dreiecke_max": 68440,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.0002824060999717594,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.0,
+      "gleich": 0.9221365195762099,
+      "gradterm": 0.923362577300328,
+      "mischung": 0.09044472792034669,
+      "nachbarn": 0.008704547750128636,
+      "r": 0.08874791877151939,
+      "wald05": 0.7759632430826376,
+      "wald15": 0.3399836413445051
+     },
+     "1": {
+      "bruecken": 0.0,
+      "gleich": 0.8503357607361257,
+      "gradterm": 0.8525984491587042,
+      "mischung": 0.00818024880858554,
+      "nachbarn": 7.57691515342695e-05,
+      "r": 0.007876193086276203,
+      "wald05": 0.6021189546153247,
+      "wald15": 0.11558887638186906
+     },
+     "2": {
+      "bruecken": 0.0,
+      "gleich": 0.7228667063521228,
+      "gradterm": 0.7267221921424085,
+      "mischung": 6.635852610021349e-05,
+      "nachbarn": 5.646850154973535e-09,
+      "r": 6.151311990598314e-05,
+      "wald05": 0.36222695840874763,
+      "wald15": 0.013310658267099785
+     },
+     "4": {
+      "bruecken": 0.0,
+      "gleich": 0.5225362751523662,
+      "gradterm": 0.5281251445522678,
+      "mischung": 4.403453986192714e-09,
+      "nachbarn": 3.188691667272464e-17,
+      "r": 3.783863920567858e-09,
+      "wald05": 0.1312083693980526,
+      "wald15": 0.00017717362350351185
+     }
+    },
+    "m": [
+     3541,
+     3541
+    ],
+    "n": [
+     120,
+     120
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "anzahl_quer": 1.0,
+     "gt_innen": 0.03389830508474576,
+     "gt_quer": 0.03333333333333333,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.033333333333333326,
+     "r_quer": 1.0000000000000724,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833333333333332,
+     "r_ueber_gt_quer": 30.00000000000217,
+     "rel_innen": 0.016949152542373103,
+     "rel_innen_max": 0.01694915254242391,
+     "rel_max": 0.9666666666666691,
+     "rel_median": 0.016949152542373103,
+     "rel_quer": 0.9666666666666691
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 1,
+     "gt_innen": 0.03389830508474576,
+     "gt_quer": 0.03333333333333333,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.033333333333333326,
+     "r_quer": 1.0000000000000724,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833333333333332,
+     "r_ueber_gt_quer": 30.00000000000217,
+     "rel_innen": 0.016949152542373103,
+     "rel_innen_max": 0.01694915254242391,
+     "rel_max": 0.9666666666666691,
+     "rel_median": 0.016949152542373103,
+     "rel_quer": 0.9666666666666691
+    },
+    "waelder": [
+     31
+    ]
+   },
+   "q": {
+    "0.5": 287,
+    "1": 574,
+    "2": 1149,
+    "4": 2298
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.07816859644168316,
+     "eps_max": 2.552122352337207,
+     "eps_median": 1.7276609812688668,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.0,
+     "zerfallen": 119,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.07786783394521322,
+     "eps_max": 23.675958188143408,
+     "eps_median": 1.7817390509536755,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 196,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.07792290313470772,
+     "eps_max": 11.543554006963685,
+     "eps_median": 1.7544021658386735,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 195,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.07756848347924317,
+     "eps_max": 2.506244152411484,
+     "eps_median": 1.7332642791418837,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5821117575021233,
+     "zerfallen": 141,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.07697684269980232,
+     "eps_max": 2.4768135169151053,
+     "eps_median": 1.7449430773895704,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.362369337979094,
+     "zerfallen": 134,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.07760660830273934,
+     "eps_max": 2.7358504568861752,
+     "eps_median": 1.7414545172118086,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5853658536585667,
+     "zerfallen": 142,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.07701355549279865,
+     "eps_max": 14.776723249069587,
+     "eps_median": 2.1020720997527533,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 184,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.06339734538266026,
+     "eps_max": 11.90012420303093,
+     "eps_median": 5.897311713331218,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.8572989745378679,
+     "zerfallen": 180,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.14999576390850042,
+     "eps_max": 1.9229670677688642,
+     "eps_median": 1.1748267728342536,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.1496187517650381,
+     "eps_max": 17.50696864110759,
+     "eps_median": 1.191913381810491,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 174,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.1496667608020333,
+     "eps_max": 17.815331010445632,
+     "eps_median": 1.1897172965844485,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 178,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.14870375600112962,
+     "eps_max": 1.8522097242148483,
+     "eps_median": 1.173259617768915,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.37316763625318483,
+     "zerfallen": 1,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.14766450155323355,
+     "eps_max": 1.7685659543410992,
+     "eps_median": 1.1610591276210178,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.1689895470383278,
+     "zerfallen": 2,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.14872776051962724,
+     "eps_max": 2.048808262675342,
+     "eps_median": 1.1507885875434058,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.37804878048785007,
+     "zerfallen": 1,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.1464233267438577,
+     "eps_max": 4.916271218401153,
+     "eps_median": 1.3217904344291795,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 125,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.10694719005930528,
+     "eps_max": 7.067906210134161,
+     "eps_median": 3.752152127184173,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3929742309034008,
+     "zerfallen": 25,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.27730019768427,
+     "eps_max": 1.2115589907303415,
+     "eps_median": 0.7771902376737615,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.2769768426998024,
+     "eps_max": 5.1636205395968435,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 146,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.27700084721829993,
+     "eps_max": 5.266318537856026,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 143,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.27543772945495626,
+     "eps_max": 1.0876227257932758,
+     "eps_median": 0.7904416082552783,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.25257363547666456,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.2733592205591641,
+     "eps_max": 1.2096069912928114,
+     "eps_median": 0.7930736243530803,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.16797214969538743,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.2753614798079639,
+     "eps_max": 1.0713664055690701,
+     "eps_median": 0.791511904469492,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2428198433419464,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.2670121434622988,
+     "eps_max": 3.925935131073641,
+     "eps_median": 0.9976649582487587,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.9703740524302877,
+     "zerfallen": 65,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.1680146851171985,
+     "eps_max": 4.156388350372561,
+     "eps_median": 2.3142657269532676,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.39176189475814116,
+     "zerfallen": 4,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.4779257271957074,
+     "eps_max": 0.7424463651503608,
+     "eps_median": 0.5354770162318505,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 0.47782970912171707,
+     "eps_max": 5.163620539597538,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 102,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.4775444789607456,
+     "eps_max": 3.699738903391731,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 103,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 0.47512284665348775,
+     "eps_max": 0.7705408415193984,
+     "eps_median": 0.5349455364755784,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1649509096822236,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 0.4726419090652359,
+     "eps_max": 0.7839276659160963,
+     "eps_median": 0.5462089243735647,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.12402088772845943,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 0.4751524992939848,
+     "eps_max": 0.768483999198645,
+     "eps_median": 0.5318971944847116,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1714534377720358,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.4511310364303868,
+     "eps_max": 1.9555610786441662,
+     "eps_median": 0.6403903485452012,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.4777805393227159,
+     "zerfallen": 25,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.255570460321943,
+     "eps_max": 2.3324325009519,
+     "eps_median": 1.5302695587547068,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2757817368616293,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "voll10": {
+   "info": {
+    "bruecken": [
+     0
+    ],
+    "dreiecke_max": 68440,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.0028169014084507044,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.445039823392157,
+      "gleich": 0.445039823392157,
+      "gradterm": 0.45007928175478423,
+      "mischung": 3.74796427563763e-10,
+      "nachbarn": 6.113239013260235e-20,
+      "r": 0.04376377086902006,
+      "wald05": 0.28044590069223335,
+      "wald15": 0.11663434788007951
+     },
+     "1": {
+      "bruecken": 0.19806044440492224,
+      "gleich": 0.19806044440492224,
+      "gradterm": 0.20257135986490246,
+      "mischung": 1.4047236211455904e-19,
+      "nachbarn": 3.7371691233246975e-39,
+      "r": 0.0019152676406760884,
+      "wald05": 0.078649903215078,
+      "wald15": 0.013603571105411409
+     },
+     "2": {
+      "bruecken": 0.03911743839945875,
+      "gleich": 0.03911743839945875,
+      "gradterm": 0.04092116929352271,
+      "mischung": 1.8295229106467975e-38,
+      "nachbarn": 1.197122833399842e-77,
+      "r": 3.6284751271756697e-06,
+      "wald05": 0.006158465520951032,
+      "wald15": 0.0001836768345652134
+     },
+     "4": {
+      "bruecken": 0.0015301739869354497,
+      "gleich": 0.0015301739869354497,
+      "gradterm": 0.0016745420963491461,
+      "mischung": 3.34715408058153e-76,
+      "nachbarn": 1.4331030782472661e-154,
+      "r": 1.3165831748532492e-11,
+      "wald05": 3.7926697572742675e-05,
+      "wald15": 3.373717955589677e-08
+     }
+    },
+    "m": [
+     3550,
+     3550
+    ],
+    "n": [
+     120,
+     120
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "anzahl_quer": 10.0,
+     "gt_innen": 0.03389830508474576,
+     "gt_quer": 0.03333333333333333,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.033333333333333326,
+     "r_quer": 0.12903225806451685,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833333333333344,
+     "r_ueber_gt_quer": 3.8709677419355057,
+     "rel_innen": 0.016949152542371834,
+     "rel_innen_max": 0.016949152542379456,
+     "rel_max": 0.7416666666666685,
+     "rel_median": 0.016949152542371834,
+     "rel_quer": 0.7416666666666683
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 10,
+     "gt_innen": 0.03389830508474576,
+     "gt_quer": 0.03333333333333333,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.033333333333333326,
+     "r_quer": 0.12903225806451685,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.9833333333333344,
+     "r_ueber_gt_quer": 3.8709677419355057,
+     "rel_innen": 0.016949152542371834,
+     "rel_innen_max": 0.016949152542379456,
+     "rel_max": 0.7416666666666685,
+     "rel_median": 0.016949152542371834,
+     "rel_quer": 0.7416666666666683
+    },
+    "waelder": [
+     31
+    ]
+   },
+   "q": {
+    "0.5": 287,
+    "1": 574,
+    "2": 1149,
+    "4": 2298
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.07758591549295774,
+     "eps_max": 4.261087358935473,
+     "eps_median": 1.8247018351202196,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 159,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.07758591549295774,
+     "eps_max": 4.261087358935473,
+     "eps_median": 1.8247018351202196,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 159,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.07763661971830986,
+     "eps_max": 4.603854459245735,
+     "eps_median": 1.8205356147764347,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 167,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.07451830985915492,
+     "eps_max": 2.63075110424945,
+     "eps_median": 1.8180316032826125,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.14809324888828995,
+     "zerfallen": 141,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.06964084507042254,
+     "eps_max": 2.7525845924256034,
+     "eps_median": 1.923265302808261,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.097560975609756,
+     "zerfallen": 153,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.0775281690140845,
+     "eps_max": 2.4657131613033307,
+     "eps_median": 1.7373019812408668,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.35731707317073536,
+     "zerfallen": 128,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.07673802816901408,
+     "eps_max": 3.3834747634027913,
+     "eps_median": 2.0289852666340824,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.7471551981731256,
+     "zerfallen": 153,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.06321549295774648,
+     "eps_max": 9.845531569000645,
+     "eps_median": 6.220307029592977,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.8135798887856991,
+     "zerfallen": 165,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.1494,
+     "eps_max": 2.4817110343017026,
+     "eps_median": 1.1938799257098331,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.38153310104529625,
+     "zerfallen": 30,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.1494,
+     "eps_max": 2.4817110343017026,
+     "eps_median": 1.1938799257098331,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.38153310104529625,
+     "zerfallen": 30,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.1493605633802817,
+     "eps_max": 2.522296495497388,
+     "eps_median": 1.1916598852659768,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3728222996515679,
+     "zerfallen": 42,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.14190281690140844,
+     "eps_max": 1.9610199260308327,
+     "eps_median": 1.2086174924108697,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.10025603018461134,
+     "zerfallen": 3,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.13244647887323943,
+     "eps_max": 1.9842276032707273,
+     "eps_median": 1.2812049768944307,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.060975609756097705,
+     "zerfallen": 6,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.14928732394366195,
+     "eps_max": 1.6758171814040175,
+     "eps_median": 1.1703536759623914,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2853658536585292,
+     "zerfallen": 1,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.14633661971830986,
+     "eps_max": 2.21013514261735,
+     "eps_median": 1.3565738220221897,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.44025123798071303,
+     "zerfallen": 19,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.10629154929577464,
+     "eps_max": 6.295141848281365,
+     "eps_median": 3.7560566573981546,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5158412568651769,
+     "zerfallen": 7,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.27651267605633806,
+     "eps_max": 1.6943858618934216,
+     "eps_median": 0.8379675527091148,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.4634464751958224,
+     "zerfallen": 10,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.27651267605633806,
+     "eps_max": 1.6943858618934216,
+     "eps_median": 0.8379675527091148,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.4634464751958224,
+     "zerfallen": 10,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.27649154929577463,
+     "eps_max": 2.0644463227938035,
+     "eps_median": 0.829735306249898,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3733681462140991,
+     "zerfallen": 11,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.2619943661971831,
+     "eps_max": 1.174001342926764,
+     "eps_median": 0.815578199789475,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.07540066067538911,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.24502535211267606,
+     "eps_max": 1.2118844161303333,
+     "eps_median": 0.8715050085125416,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.05395996518711943,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.27581690140845067,
+     "eps_max": 1.2446669222326987,
+     "eps_median": 0.7891732233317746,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.19734551784160584,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.2660450704225352,
+     "eps_max": 1.5030253510603804,
+     "eps_median": 0.8843419850588524,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2621447484130172,
+     "zerfallen": 1,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.16790985915492962,
+     "eps_max": 3.3580797785837913,
+     "eps_median": 2.335015203151165,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.39270924710427035,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.4755154929577465,
+     "eps_max": 1.3901093446231116,
+     "eps_median": 0.5752275439538306,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.23585726718885985,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 0.4755154929577465,
+     "eps_max": 1.3901093446231116,
+     "eps_median": 0.5752275439538306,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.23585726718885985,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.47604366197183096,
+     "eps_max": 1.5541326092960643,
+     "eps_median": 0.5748243003077913,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.3133159268929504,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 0.4529295774647888,
+     "eps_max": 0.8128291733658082,
+     "eps_median": 0.5521773959188617,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.05006274973673959,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 0.42752676056338035,
+     "eps_max": 0.889552027903366,
+     "eps_median": 0.5914869525629283,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.034377719756309676,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 0.4745042253521126,
+     "eps_max": 0.7544058581653355,
+     "eps_median": 0.5475351713107237,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.1237162750217518,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.44944788732394364,
+     "eps_max": 0.8482054418178464,
+     "eps_median": 0.6106334696710916,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.2368675622389279,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.25563661971830987,
+     "eps_max": 2.1748757050307823,
+     "eps_median": 1.4852414957223767,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.30954319755228693,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "voll3": {
+   "info": {
+    "bruecken": [
+     0
+    ],
+    "dreiecke_max": 68440,
+    "foster_fehler": 8.526512829121202e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.000846740050804403,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": 0.7841794945499454,
+      "gleich": 0.7841794945499454,
+      "gradterm": 0.7872051627912711,
+      "mischung": 0.0008756929083666155,
+      "nachbarn": 8.292226704370567e-07,
+      "r": 0.07585629669813503,
+      "wald05": 0.560380125219953,
+      "wald15": 0.1889581112834279
+     },
+     "1": {
+      "bruecken": 0.6149374796726078,
+      "gleich": 0.6149374796726078,
+      "gradterm": 0.6196919683252315,
+      "mischung": 7.668380697635817e-07,
+      "nachbarn": 6.876102371667636e-13,
+      "r": 0.005754177748755492,
+      "wald05": 0.3140258847415302,
+      "wald15": 0.03570516781980032
+     },
+     "2": {
+      "bruecken": 0.3778279107613859,
+      "gleich": 0.3778279107613859,
+      "gradterm": 0.3836981204937941,
+      "mischung": 5.73790699196702e-13,
+      "nachbarn": 4.50293179291936e-25,
+      "r": 3.281437058253765e-05,
+      "wald05": 0.09841346634938321,
+      "wald15": 0.0012674790302696867
+     },
+     "4": {
+      "bruecken": 0.1427539301503138,
+      "gleich": 0.1427539301503138,
+      "gradterm": 0.14722424767047013,
+      "mischung": 3.292357664846402e-25,
+      "nachbarn": 2.0276394731683964e-49,
+      "r": 1.0767829167281128e-09,
+      "wald05": 0.009685210358901181,
+      "wald15": 1.6065030921733853e-06
+     }
+    },
+    "m": [
+     3543,
+     3543
+    ],
+    "n": [
+     120,
+     120
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "anzahl_quer": 3.0,
+     "gt_innen": 0.03389830508474576,
+     "gt_quer": 0.03333333333333333,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.033333333333333326,
+     "r_quer": 0.35483870967741765,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.983333333333334,
+     "r_ueber_gt_quer": 10.64516129032253,
+     "rel_innen": 0.016949152542372257,
+     "rel_innen_max": 0.0169491525424002,
+     "rel_max": 0.9060606060606057,
+     "rel_median": 0.016949152542372257,
+     "rel_quer": 0.9060606060606057
+    },
+    "r_gradterm_netz0": {
+     "anzahl_quer": 3,
+     "gt_innen": 0.03389830508474576,
+     "gt_quer": 0.03333333333333333,
+     "gt_rang_quer": 0.0,
+     "r_innen": 0.033333333333333326,
+     "r_quer": 0.35483870967741765,
+     "r_rang_quer": 1.0,
+     "r_ueber_gt_innen": 0.983333333333334,
+     "r_ueber_gt_quer": 10.64516129032253,
+     "rel_innen": 0.016949152542372257,
+     "rel_innen_max": 0.0169491525424002,
+     "rel_max": 0.9060606060606057,
+     "rel_median": 0.016949152542372257,
+     "rel_quer": 0.9060606060606057
+    },
+    "waelder": [
+     31
+    ]
+   },
+   "q": {
+    "0.5": 287,
+    "1": 574,
+    "2": 1149,
+    "4": 2298
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.07793254304261925,
+     "eps_max": 7.8349914617614935,
+     "eps_median": 1.804825180261623,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 183,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.07793254304261925,
+     "eps_max": 7.8349914617614935,
+     "eps_median": 1.804825180261623,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 183,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.0779424216765453,
+     "eps_max": 11.841736702821063,
+     "eps_median": 1.824751484320071,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 184,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.07676686423934519,
+     "eps_max": 2.4229373414023883,
+     "eps_median": 1.7175277487324012,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.28107625502211747,
+     "zerfallen": 122,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.07512277730736663,
+     "eps_max": 2.6203683457141675,
+     "eps_median": 1.7748329568383532,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.17073170731707318,
+     "zerfallen": 136,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.07771239062941011,
+     "eps_max": 2.754426457061477,
+     "eps_median": 1.7155313533784486,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.55801921655581,
+     "zerfallen": 131,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.07702935365509456,
+     "eps_max": 5.1375065424071344,
+     "eps_median": 2.023997998764095,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 166,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.06348292407564211,
+     "eps_max": 10.467717169181736,
+     "eps_median": 5.898518551286388,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.6898195936245596,
+     "zerfallen": 181,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.14970222974880046,
+     "eps_max": 5.330069674763102,
+     "eps_median": 1.2835589928565851,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 121,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.14970222974880046,
+     "eps_max": 5.330069674763102,
+     "eps_median": 1.2835589928565851,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 121,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.14948489980242732,
+     "eps_max": 5.431472457500451,
+     "eps_median": 1.3033113948103658,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 120,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.14709003669206885,
+     "eps_max": 1.8212069874149392,
+     "eps_median": 1.168971281061029,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.2091838805243292,
+     "zerfallen": 2,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.14399379057296077,
+     "eps_max": 1.6164368096020842,
+     "eps_median": 1.1882692512860542,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.12195121951219508,
+     "zerfallen": 1,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.14903753880891898,
+     "eps_max": 1.924891854302639,
+     "eps_median": 1.1684220018849354,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.3632668144863344,
+     "zerfallen": 2,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.14631103584532884,
+     "eps_max": 4.175119093292253,
+     "eps_median": 1.342938845794253,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.7979396857188782,
+     "zerfallen": 62,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.10689669771380185,
+     "eps_max": 6.495889324649511,
+     "eps_median": 3.7160990817888213,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.5347293904368393,
+     "zerfallen": 15,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.2769517358171042,
+     "eps_max": 2.3917605456058597,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 81,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.2769517358171042,
+     "eps_max": 2.3917605456058597,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 81,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.2767471069714931,
+     "eps_max": 3.3409244467606127,
+     "eps_median": 1.0,
+     "netze_mit_zerfall": 1,
+     "quer_median": 1.0,
+     "zerfallen": 77,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.2721690657634773,
+     "eps_max": 1.1863469604908552,
+     "eps_median": 0.7839370810957621,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.13804234022495146,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.2668077900084674,
+     "eps_max": 1.2102493994215608,
+     "eps_median": 0.8005923038555649,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.0861618798955613,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.27568727067456955,
+     "eps_max": 1.0538732574026177,
+     "eps_median": 0.7998861069874558,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.22166838093730568,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.26686423934518766,
+     "eps_max": 2.790127995907236,
+     "eps_median": 0.9033139576693768,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.4305719743072037,
+     "zerfallen": 23,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.16837990403612757,
+     "eps_max": 3.689494813405945,
+     "eps_median": 2.341660108338973,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.3342211965607955,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.47729325430426195,
+     "eps_max": 2.625434227746781,
+     "eps_median": 0.6101848284011496,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.48607484769364667,
+     "zerfallen": 25,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 0.47729325430426195,
+     "eps_max": 2.625434227746781,
+     "eps_median": 0.6101848284011496,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.48607484769364667,
+     "zerfallen": 25,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.47659469376234836,
+     "eps_max": 2.160266538034022,
+     "eps_median": 0.6074223126412901,
+     "netze_mit_zerfall": 1,
+     "quer_median": 0.47780678851174924,
+     "zerfallen": 28,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 0.4695286480383855,
+     "eps_max": 0.8100876435229336,
+     "eps_median": 0.5469007045017437,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.07744707471881067,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 0.4610414902624894,
+     "eps_max": 0.8488354400057023,
+     "eps_median": 0.558099520251581,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.05091383812010456,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 0.47479960485464295,
+     "eps_max": 0.7837363060195419,
+     "eps_median": 0.5426093108677519,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.16749742859404138,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.4502907140841095,
+     "eps_max": 1.4639586115556176,
+     "eps_median": 0.6274890475920666,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.3184382571633786,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.2554459497600903,
+     "eps_max": 2.063661731721635,
+     "eps_median": 1.494882518719098,
+     "netze_mit_zerfall": 0,
+     "quer_median": 0.25474512869793986,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "vollstaendig": {
+   "info": {
+    "bruecken": [
+     0
+    ],
+    "dreiecke_max": 551300,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.0,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "1": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "2": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "4": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     }
+    },
+    "m": [
+     11175,
+     11175
+    ],
+    "n": [
+     150,
+     150
+    ],
+    "netze": 1,
+    "r_gradterm": {
+     "rel_max": 0.006711409395976212,
+     "rel_median": 0.0067114093959729365
+    },
+    "r_gradterm_netz0": {
+     "rel_max": 0.006711409395976212,
+     "rel_median": 0.0067114093959729365
+    },
+    "waelder": [
+     76
+    ]
+   },
+   "q": {
+    "0.5": 376,
+    "1": 752,
+    "2": 1503,
+    "4": 3006
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.03309530201342282,
+     "eps_max": 2.671316249584005,
+     "eps_median": 1.752217669868833,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 113,
+     "ziehungen": 200
+    },
+    "0.5|gleich": {
+     "behalten": 0.03309530201342282,
+     "eps_max": 2.671316249584005,
+     "eps_median": 1.752217669868833,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 113,
+     "ziehungen": 200
+    },
+    "0.5|gradterm": {
+     "behalten": 0.03309530201342282,
+     "eps_max": 2.671316249584005,
+     "eps_median": 1.752217669868833,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 113,
+     "ziehungen": 200
+    },
+    "0.5|mischung": {
+     "behalten": 0.03309530201342282,
+     "eps_max": 2.671316249584005,
+     "eps_median": 1.752217669868833,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 113,
+     "ziehungen": 200
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.03309530201342282,
+     "eps_max": 2.671316249584005,
+     "eps_median": 1.752217669868833,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 113,
+     "ziehungen": 200
+    },
+    "0.5|r": {
+     "behalten": 0.03309530201342282,
+     "eps_max": 2.6713162495840077,
+     "eps_median": 1.7522176698688339,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 113,
+     "ziehungen": 200
+    },
+    "0.5|wald05": {
+     "behalten": 0.032834899328859066,
+     "eps_max": 3.5465330805766744,
+     "eps_median": 2.082928026075036,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 128,
+     "ziehungen": 200
+    },
+    "0.5|wald15": {
+     "behalten": 0.026853243847874717,
+     "eps_max": 13.563543974383307,
+     "eps_median": 8.499498690890865,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 169,
+     "ziehungen": 200
+    },
+    "1|bruecken": {
+     "behalten": 0.06502908277404922,
+     "eps_max": 1.7233211939221147,
+     "eps_median": 1.154432307687653,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|gleich": {
+     "behalten": 0.06502908277404922,
+     "eps_max": 1.7233211939221147,
+     "eps_median": 1.154432307687653,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|gradterm": {
+     "behalten": 0.06502908277404922,
+     "eps_max": 1.7233211939221147,
+     "eps_median": 1.154432307687653,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|mischung": {
+     "behalten": 0.06502908277404922,
+     "eps_max": 1.7233211939221147,
+     "eps_median": 1.154432307687653,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|nachbarn": {
+     "behalten": 0.06502908277404922,
+     "eps_max": 1.7233211939221147,
+     "eps_median": 1.154432307687653,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|r": {
+     "behalten": 0.06502908277404922,
+     "eps_max": 1.7233211939221147,
+     "eps_median": 1.1544323076876521,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "1|wald05": {
+     "behalten": 0.064131096196868,
+     "eps_max": 1.9478784055481517,
+     "eps_median": 1.3407974334708626,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 1,
+     "ziehungen": 200
+    },
+    "1|wald15": {
+     "behalten": 0.04576286353467562,
+     "eps_max": 9.51303220033699,
+     "eps_median": 5.304514610253725,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 9,
+     "ziehungen": 200
+    },
+    "2|bruecken": {
+     "behalten": 0.12581431767337808,
+     "eps_max": 1.323971277991975,
+     "eps_median": 0.7924842984568714,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|gleich": {
+     "behalten": 0.12581431767337808,
+     "eps_max": 1.323971277991975,
+     "eps_median": 0.7924842984568714,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|gradterm": {
+     "behalten": 0.12581431767337808,
+     "eps_max": 1.3239712779919754,
+     "eps_median": 0.7924842984568715,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|mischung": {
+     "behalten": 0.12581431767337808,
+     "eps_max": 1.3239712779919754,
+     "eps_median": 0.7924842984568715,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|nachbarn": {
+     "behalten": 0.12581431767337808,
+     "eps_max": 1.3239712779919754,
+     "eps_median": 0.7924842984568715,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|r": {
+     "behalten": 0.12581431767337808,
+     "eps_max": 1.3239712779919754,
+     "eps_median": 0.7924842984568702,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald05": {
+     "behalten": 0.1225682326621924,
+     "eps_max": 1.2411915645002543,
+     "eps_median": 0.891755065471685,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "2|wald15": {
+     "behalten": 0.0739248322147651,
+     "eps_max": 4.800953627182576,
+     "eps_median": 3.298271031964748,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|bruecken": {
+     "behalten": 0.2357977628635347,
+     "eps_max": 0.7340996068925303,
+     "eps_median": 0.5381878490242417,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gleich": {
+     "behalten": 0.2357977628635347,
+     "eps_max": 0.7340996068925303,
+     "eps_median": 0.5381878490242417,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|gradterm": {
+     "behalten": 0.2357977628635347,
+     "eps_max": 0.7340996068925305,
+     "eps_median": 0.5381878490242429,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|mischung": {
+     "behalten": 0.2357977628635347,
+     "eps_max": 0.7340996068925305,
+     "eps_median": 0.5381878490242429,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|nachbarn": {
+     "behalten": 0.2357977628635347,
+     "eps_max": 0.7340996068925305,
+     "eps_median": 0.5381878490242429,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|r": {
+     "behalten": 0.2357977628635347,
+     "eps_max": 0.7340996068925298,
+     "eps_median": 0.5381878490242419,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald05": {
+     "behalten": 0.2253333333333333,
+     "eps_max": 0.9664112332995465,
+     "eps_median": 0.6111774619391815,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    },
+    "4|wald15": {
+     "behalten": 0.1158255033557047,
+     "eps_max": 3.4137399893121625,
+     "eps_median": 2.0485350436767655,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 200
+    }
+   }
+  },
+  "zufall": {
+   "info": {
+    "bruecken": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dreiecke_max": 11454,
+    "foster_fehler": 2.842170943040401e-14,
+    "kanten_ohne_gemeinsame_nachbarn": 0.00039209827001672004,
+    "keine_quer": {
+     "0.5": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "1": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "2": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     },
+     "4": {
+      "bruecken": null,
+      "gleich": null,
+      "gradterm": null,
+      "mischung": null,
+      "nachbarn": null,
+      "r": null,
+      "wald05": null,
+      "wald15": null
+     }
+    },
+    "m": [
+     3864,
+     4101
+    ],
+    "n": [
+     200,
+     200
+    ],
+    "netze": 40,
+    "r_gradterm": {
+     "rel_max": 0.015910135585513168,
+     "rel_median": 0.00464310943935322
+    },
+    "r_gradterm_netz0": {
+     "rel_max": 0.016332864352050693,
+     "rel_median": 0.00471899165481516
+    },
+    "waelder": [
+     21,
+     22,
+     21,
+     21,
+     21,
+     21,
+     21,
+     22,
+     21,
+     22,
+     21,
+     21,
+     21,
+     20,
+     21,
+     22,
+     21,
+     21,
+     22,
+     22,
+     21,
+     21,
+     21,
+     21,
+     21,
+     21,
+     22,
+     21,
+     21,
+     21,
+     22,
+     21,
+     21,
+     21,
+     22,
+     21,
+     21,
+     22,
+     21,
+     22
+    ]
+   },
+   "q": {
+    "0.5": 530,
+    "1": 1060,
+    "2": 2119,
+    "4": 4239
+   },
+   "zellen": {
+    "0.5|bruecken": {
+     "behalten": 0.12499129851282213,
+     "eps_max": 3.3756645471781423,
+     "eps_median": 1.7707902766043642,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 277,
+     "ziehungen": 400
+    },
+    "0.5|gleich": {
+     "behalten": 0.12499129851282213,
+     "eps_max": 3.3756645471781423,
+     "eps_median": 1.7707902766043642,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 277,
+     "ziehungen": 400
+    },
+    "0.5|gradterm": {
+     "behalten": 0.12490899740988376,
+     "eps_max": 2.6288998873509675,
+     "eps_median": 1.7413570095918365,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 255,
+     "ziehungen": 400
+    },
+    "0.5|mischung": {
+     "behalten": 0.12464890170324279,
+     "eps_max": 2.5005367750605023,
+     "eps_median": 1.7597677321788516,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 262,
+     "ziehungen": 400
+    },
+    "0.5|nachbarn": {
+     "behalten": 0.1237561495223744,
+     "eps_max": 2.949287627987882,
+     "eps_median": 1.8944730573875177,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 261,
+     "ziehungen": 400
+    },
+    "0.5|r": {
+     "behalten": 0.12489107255134925,
+     "eps_max": 2.7892625256744736,
+     "eps_median": 1.7406231484791408,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 244,
+     "ziehungen": 400
+    },
+    "0.5|wald05": {
+     "behalten": 0.12314718709381064,
+     "eps_max": 4.092318011916236,
+     "eps_median": 1.9859420085608235,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 300,
+     "ziehungen": 400
+    },
+    "0.5|wald15": {
+     "behalten": 0.10065697092260911,
+     "eps_max": 9.117599543818994,
+     "eps_median": 5.230564697020723,
+     "netze_mit_zerfall": 40,
+     "quer_median": null,
+     "zerfallen": 356,
+     "ziehungen": 400
+    },
+    "1|bruecken": {
+     "behalten": 0.2341415128012053,
+     "eps_max": 1.9724805168427046,
+     "eps_median": 1.164012294031795,
+     "netze_mit_zerfall": 4,
+     "quer_median": null,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "1|gleich": {
+     "behalten": 0.2341415128012053,
+     "eps_max": 1.9724805168427046,
+     "eps_median": 1.164012294031795,
+     "netze_mit_zerfall": 4,
+     "quer_median": null,
+     "zerfallen": 4,
+     "ziehungen": 400
+    },
+    "1|gradterm": {
+     "behalten": 0.23398816458188826,
+     "eps_max": 2.0062475719882586,
+     "eps_median": 1.160123482830187,
+     "netze_mit_zerfall": 6,
+     "quer_median": null,
+     "zerfallen": 6,
+     "ziehungen": 400
+    },
+    "1|mischung": {
+     "behalten": 0.23315885133699632,
+     "eps_max": 2.0238231748265667,
+     "eps_median": 1.185297669011891,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "1|nachbarn": {
+     "behalten": 0.2300235608291829,
+     "eps_max": 1.8461202083745798,
+     "eps_median": 1.2547657105091186,
+     "netze_mit_zerfall": 2,
+     "quer_median": null,
+     "zerfallen": 2,
+     "ziehungen": 400
+    },
+    "1|r": {
+     "behalten": 0.23391832672011842,
+     "eps_max": 1.995410083775,
+     "eps_median": 1.1690812487030806,
+     "netze_mit_zerfall": 1,
+     "quer_median": null,
+     "zerfallen": 1,
+     "ziehungen": 400
+    },
+    "1|wald05": {
+     "behalten": 0.2279097655121418,
+     "eps_max": 1.8673419962929643,
+     "eps_median": 1.321075431113677,
+     "netze_mit_zerfall": 5,
+     "quer_median": null,
+     "zerfallen": 5,
+     "ziehungen": 400
+    },
+    "1|wald15": {
+     "behalten": 0.1650566606816944,
+     "eps_max": 6.473568703287894,
+     "eps_median": 3.252262602746969,
+     "netze_mit_zerfall": 10,
+     "quer_median": null,
+     "zerfallen": 11,
+     "ziehungen": 400
+    },
+    "2|bruecken": {
+     "behalten": 0.41310214502381626,
+     "eps_max": 1.2362290940588831,
+     "eps_median": 0.8029883603988426,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|gleich": {
+     "behalten": 0.41310214502381626,
+     "eps_max": 1.2362290940588831,
+     "eps_median": 0.8029883603988426,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|gradterm": {
+     "behalten": 0.41242540949713513,
+     "eps_max": 1.0940776734754758,
+     "eps_median": 0.7912163723680512,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|mischung": {
+     "behalten": 0.40988640447278946,
+     "eps_max": 1.1520564166076799,
+     "eps_median": 0.8010333088805897,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|nachbarn": {
+     "behalten": 0.4014373405330198,
+     "eps_max": 1.18798541763345,
+     "eps_median": 0.8353505781671231,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|r": {
+     "behalten": 0.41242012933711036,
+     "eps_max": 1.0598465255162175,
+     "eps_median": 0.7848742610898154,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald05": {
+     "behalten": 0.3954215873187185,
+     "eps_max": 1.2902438524596285,
+     "eps_median": 0.8940623078342833,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "2|wald15": {
+     "behalten": 0.2546144937211215,
+     "eps_max": 4.191423975547316,
+     "eps_median": 2.0698687336992743,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|bruecken": {
+     "behalten": 0.6556904873937305,
+     "eps_max": 0.8046606055621419,
+     "eps_median": 0.5445809900090133,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gleich": {
+     "behalten": 0.6556904873937305,
+     "eps_max": 0.8046606055621419,
+     "eps_median": 0.5445809900090133,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|gradterm": {
+     "behalten": 0.6537191971018501,
+     "eps_max": 0.7438795863883629,
+     "eps_median": 0.5380616384576078,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|mischung": {
+     "behalten": 0.6489312016248175,
+     "eps_max": 0.7969339034258738,
+     "eps_median": 0.5489897266002002,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|nachbarn": {
+     "behalten": 0.6307489368510273,
+     "eps_max": 0.8880107934665036,
+     "eps_median": 0.56718148400683,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|r": {
+     "behalten": 0.6537121865314939,
+     "eps_max": 0.8759218195836591,
+     "eps_median": 0.5348376149317012,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald05": {
+     "behalten": 0.6189599282785379,
+     "eps_max": 0.8740681896532161,
+     "eps_median": 0.600099616172872,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    },
+    "4|wald15": {
+     "behalten": 0.3757802697670501,
+     "eps_max": 2.533769753603539,
+     "eps_median": 1.3374568812424057,
+     "netze_mit_zerfall": 0,
+     "quer_median": null,
+     "zerfallen": 0,
+     "ziehungen": 400
+    }
+   }
+  }
+ },
+ "zusage": {
+  "gegenprobe": [
+   {
+    "darunter": 100,
+    "eps_max": 0.48417111235404264,
+    "n": 100,
+    "netz": "K100, eps = 0,5",
+    "q": 4931,
+    "ziehungen": 100,
+    "zugesagt": 0.5
+   },
+   {
+    "darunter": 100,
+    "eps_max": 0.7251219710322665,
+    "n": 120,
+    "netz": "zwei K60, 3 Querverbindungen, c = 4",
+    "q": 2298,
+    "ziehungen": 100,
+    "zugesagt": 0.8427827135974224
+   }
+  ],
+  "vollstaendig": [
+   {
+    "behalten_c1": 0.9999886081476761,
+    "behalten_chernoff": 0.9711654907632635,
+    "m": 190,
+    "n": 20,
+    "q_c1": 2157,
+    "q_chernoff": 672
+   },
+   {
+    "behalten_c1": 0.9649027074664215,
+    "behalten_chernoff": 0.6307429452379344,
+    "m": 4950,
+    "n": 100,
+    "q_c1": 16579,
+    "q_chernoff": 4931
+   },
+   {
+    "behalten_c1": 0.9448027154723194,
+    "behalten_chernoff": 0.575771484982922,
+    "m": 7140,
+    "n": 120,
+    "q_c1": 20682,
+    "q_chernoff": 6122
+   },
+   {
+    "behalten_c1": 0.91120330792396,
+    "behalten_chernoff": 0.5096785491130543,
+    "m": 11175,
+    "n": 150,
+    "q_c1": 27058,
+    "q_chernoff": 7964
+   },
+   {
+    "behalten_c1": 0.8529574225593751,
+    "behalten_chernoff": 0.4289998681731183,
+    "m": 19900,
+    "n": 200,
+    "q_c1": 38148,
+    "q_chernoff": 11151
+   }
+  ]
+ },
+ "zusammenhang": {
+  "dicht10": {
+   "gleich": {
+    "zerfallen": 43,
+    "ziehungen": 10000
+   },
+   "nachbarn": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "dicht3": {
+   "gleich": {
+    "zerfallen": 2121,
+    "ziehungen": 10000
+   },
+   "nachbarn": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "dreiecksfrei3": {
+   "gleich": {
+    "zerfallen": 1452,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "dreiecksfrei6": {
+   "gleich": {
+    "zerfallen": 206,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "dreiecksfrei_zufall": {
+   "gleich": {
+    "zerfallen": 427,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "hallen": {
+   "bruecken": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "gleich": {
+    "zerfallen": 27,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "voll1": {
+   "bruecken": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "gleich": {
+    "zerfallen": 7149,
+    "ziehungen": 10000
+   },
+   "nachbarn": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "voll10": {
+   "gleich": {
+    "zerfallen": 376,
+    "ziehungen": 10000
+   },
+   "nachbarn": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  },
+  "voll3": {
+   "gleich": {
+    "zerfallen": 3700,
+    "ziehungen": 10000
+   },
+   "nachbarn": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   },
+   "r": {
+    "zerfallen": 0,
+    "ziehungen": 10000
+   }
+  }
+ }
+}
