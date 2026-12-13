@@ -1,5 +1,7 @@
 # Netz ausdünnen – wann braucht man den Widerstand?
 
+**[→ Demo live ausprobieren](https://sebastianhanisch-netz-ausduennen-demo.streamlit.app/)**
+
 Konzept-Demo der Reihe „Irrfahrten auf Netzen“ (Streamlit, Teil des Portfolios von Sebastian Hanisch).
 
 Die Demo „Widerstand als Netzmaß“ ordnet Knotenpaare und findet, dass R auf dichten Netzen ohne Engpass Nichtnachbarn fast wie die zwei Endgrade ordnet. Diese Demo stellt eine andere Aufgabe (Kanten zufällig ziehen und umgewichten): An den wenigen Engpasskanten folgt R nicht den Graden, und beim Ziehen nach R blieb in den gemessenen Netzen ab c = 2 (q = c·n·ln n Züge) jede Ziehung zusammenhängend; wo die Bauart es zulässt, leisten das auch einfachere Regeln (bei genau einer Tür die Brückensuche, auf dichten Netzen mit vielen Dreiecken das Zählen gemeinsamer Nachbarn), während bei c = 2 auf den gemessenen dreiecksfreien Hälften ein Teil der gleichverteilten Ziehungen zerfiel und keine nach R (bei je K30,30 mit drei Querverbindungen deutlich; mit sechs und auf den zufällig verdrahteten Hälften nur wenige). Verglichen sind nur die gezeigten Regeln; dass es auf dreiecksfreien Netzen ohne R nicht geht, ist damit nicht gezeigt.
